@@ -1,7 +1,5 @@
 # Do LLMs hallucinate protein function?
 
-Measures how often LLMs make unsupported functional claims about proteins, comparing three Swiss-Prot strata that differ in how well characterized the proteins are, under two prompt conditions (default vs. abstention allowed).
-
 ## Layout
 
 ```
