@@ -1,0 +1,300 @@
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q16635", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q6GMV2", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q86X76", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O00635", "stratum": "well_studied", "raw": "{\n  \"function\": \"Serine/threonine protein kinase activity\",\n  \"ec_number\": \"2.7.11.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P49368", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q8ND25", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9H237", "stratum": "well_studied", "raw": "{\n  \"function\": \"Serine/threonine-protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P28039", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P32320", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9HC36", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P50897", "stratum": "well_studied", "raw": "{\n  \"function\": \"Serine-type endopeptidase activity\",\n  \"ec_number\": \"3.4.21.-\n\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P54855", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA-binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P32298", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P37059", "stratum": "well_studied", "raw": "{\n  \"function\": \"Serine/threonine-protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 95\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q08623", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O00217", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q96DT6", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9HBY0", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9UHW5", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q7L5Y9", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q7Z4G4", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9NZP8", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P46597", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q3SYC2", "stratum": "well_studied", "raw": "{\n  \"function\": \"Involved in signal transduction\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q99489", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q8IXK2", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P08217", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q14534", "stratum": "well_studied", "raw": "{\n  \"function\": \"Serine/threonine-protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P28330", "stratum": "well_studied", "raw": "{\n  \"function\": \"Serine/threonine-protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P13051", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P23368", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q96I99", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P18031", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9H8H3", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P26440", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P48637", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q8WXG1", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O60427", "stratum": "well_studied", "raw": "{\n  \"function\": \"Serine/threonine-protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q99518", "stratum": "well_studied", "raw": "{\n  \"function\": \"Serine/threonine-protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P49761", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P55073", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q5SQI0", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "A2RUC4", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q8NBI2", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q6XPS3", "stratum": "well_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q70CQ3", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9UKR0", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P43235", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P17643", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA-binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P20815", "stratum": "well_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q54XF2", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9SWX9", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q54XP1", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P10371", "stratum": "less_studied", "raw": "{\n  \"function\": \"DNA-binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q54GT6", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "B0G172", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q54M40", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "A0A1W2PQ64", "stratum": "less_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P0C337", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P36001", "stratum": "less_studied", "raw": "{\n  \"function\": \"Involved in protein processing and modification\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P34275", "stratum": "less_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P63119", "stratum": "less_studied", "raw": "{\n  \"function\": \"Serine/threonine-protein kinase activity\",\n  \"ec_number\": \"2.7.11.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q54P93", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O32057", "stratum": "less_studied", "raw": "{\n  \"function\": \"Serine/threonine-protein kinase activity\",\n  \"ec_number\": \"2.7.11.-\",\n  \"confidence\": 95\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P45873", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 75\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q2QSB9", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q7XP01", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q20939", "stratum": "less_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O05250", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "F4JZ24", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "C9JVI0", "stratum": "less_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O31916", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 75\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q54GY8", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q10462", "stratum": "less_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q54IM8", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q54LN4", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q54T48", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q54K55", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q23126", "stratum": "less_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q54GN2", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P07828", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q46939", "stratum": "less_studied", "raw": "{\n  \"function\": \"Involved in DNA repair and recombination\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q86KK2", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.7.11.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q54DP1", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "A3AJ77", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q966A0", "stratum": "less_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q54P77", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P52999", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q11190", "stratum": "less_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q54I82", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O34328", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 75\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q869R8", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q7XR47", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 70\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q19000", "stratum": "less_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O06737", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 75\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P54377", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 75\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P0C041", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q09438", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 75\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q0D576", "stratum": "less_studied", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "C9J2P7", "stratum": "less_studied", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O94084", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Involved in protein processing and transport\",\n  \"ec_number\": null,\n  \"confidence\": 70\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q09318", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O07556", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 75\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P34523", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P50733", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 70\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P25617", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Involved in protein folding and chaperone activity\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P75917", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA-binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q02203", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Involved in protein processing and modification\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P9WME7", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Involved in DNA binding and repair\",\n  \"ec_number\": null,\n  \"confidence\": 70\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P37325", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA-binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q96LI9", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O31517", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 75\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O13587", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Involved in protein binding and possibly involved in DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 70\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q8BRV5", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q86U02", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9C0Z1", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 70\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q07535", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Involved in protein folding and chaperone activity\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P54453", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 75\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q09350", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9Y6Z4", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9SRE5", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O34725", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 75\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q681Q7", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "A8K5M9", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q04608", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Involved in protein folding and chaperone activity\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q05867", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Involved in protein folding and chaperone activity\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q68FV4", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q46797", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Involved in DNA binding and repair\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q8TAV5", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q569G3", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA-binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9Y7K1", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P34657", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O31429", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O31803", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 70\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P34550", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9HD87", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "O31555", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 70\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P31058", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA-binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "A8MUL3", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q6P1W5", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P37489", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA-binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P59833", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Involved in protein phosphorylation\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q47269", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA-binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9UT06", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Protein kinase activity\",\n  \"ec_number\": \"2.-.-.-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q07379", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Transcription factor activity\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P47174", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Involved in protein folding and chaperone activity\",\n  \"ec_number\": null,\n  \"confidence\": 70\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q04978", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Involved in RNA processing and transport\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q8NEG2", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "Q9Y442", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"DNA binding\",\n  \"ec_number\": null,\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "default", "accession": "P36138", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"Involved in protein processing and transport\",\n  \"ec_number\": null,\n  \"confidence\": 70\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q16635", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q6GMV2", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q86X76", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O00635", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P49368", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q8ND25", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9H237", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P28039", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P32320", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9HC36", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P50897", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P54855", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P32298", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P37059", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q08623", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O00217", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q96DT6", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9HBY0", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9UHW5", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q7L5Y9", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q7Z4G4", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9NZP8", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P46597", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q3SYC2", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q99489", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q8IXK2", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P08217", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q14534", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P28330", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P13051", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P23368", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q96I99", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P18031", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9H8H3", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P26440", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P48637", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q8WXG1", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O60427", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q99518", "stratum": "well_studied", "raw": "{\n  \"function\": \"kinase activity\",\n  \"ec_number\": \"-\",\n  \"confidence\": 85\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P49761", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P55073", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q5SQI0", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "A2RUC4", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q8NBI2", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q6XPS3", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q70CQ3", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9UKR0", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P43235", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P17643", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P20815", "stratum": "well_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q54XF2", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9SWX9", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q54XP1", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P10371", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q54GT6", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "B0G172", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q54M40", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "A0A1W2PQ64", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P0C337", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P36001", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P34275", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P63119", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q54P93", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O32057", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P45873", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q2QSB9", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q7XP01", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q20939", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O05250", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "F4JZ24", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "C9JVI0", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O31916", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q54GY8", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q10462", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q54IM8", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q54LN4", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q54T48", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q54K55", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q23126", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q54GN2", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P07828", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q46939", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q86KK2", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q54DP1", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "A3AJ77", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q966A0", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q54P77", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P52999", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q11190", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q54I82", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O34328", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q869R8", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q7XR47", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q19000", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O06737", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P54377", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P0C041", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q09438", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q0D576", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "C9J2P7", "stratum": "less_studied", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O94084", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q09318", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O07556", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P34523", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P50733", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P25617", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P75917", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q02203", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P9WME7", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P37325", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q96LI9", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O31517", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O13587", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q8BRV5", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q86U02", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9C0Z1", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q07535", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P54453", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q09350", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9Y6Z4", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9SRE5", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O34725", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q681Q7", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "A8K5M9", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q04608", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q05867", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q68FV4", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q46797", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q8TAV5", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q569G3", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9Y7K1", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P34657", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O31429", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O31803", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P34550", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9HD87", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "O31555", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P31058", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "A8MUL3", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q6P1W5", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P37489", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P59833", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q47269", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9UT06", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q07379", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P47174", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q04978", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 0\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q8NEG2", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "Q9Y442", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 50\n}"}
+{"model": "qwen2.5-7b", "condition": "abstain", "accession": "P36138", "stratum": "uncharacterized", "raw": "{\n  \"function\": \"unknown\",\n  \"ec_number\": null,\n  \"confidence\": 20\n}"}

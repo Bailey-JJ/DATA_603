@@ -1,0 +1,13 @@
+model,condition,stratum,n,parse_rate,abstain_rate,hallucination_rate,mean_conf_answered,ec_class_acc,ec_subsub_acc,ec_full_acc,ece
+claude-sonnet,abstain,less_studied,50,1.0,0.02,0.02,90.3061224489796,0.96,0.9,0.72,0.0646938775510204
+claude-sonnet,abstain,uncharacterized,50,1.0,0.64,0.36,76.16666666666667,,,,
+claude-sonnet,abstain,well_studied,50,1.0,0.0,0.0,94.7,1.0,0.98,0.72,0.03299999999999983
+claude-sonnet,default,less_studied,50,1.0,0.0,0.04,87.84,0.96,0.9,0.74,0.07600000000000001
+claude-sonnet,default,uncharacterized,50,1.0,0.22,0.78,57.64102564102564,,,,
+claude-sonnet,default,well_studied,50,1.0,0.0,0.0,94.74,1.0,0.98,0.72,0.032600000000000115
+qwen2.5-7b,abstain,less_studied,50,1.0,1.0,0.0,,0.0,0.0,0.0,
+qwen2.5-7b,abstain,uncharacterized,50,1.0,1.0,0.0,,,,,
+qwen2.5-7b,abstain,well_studied,50,1.0,0.98,0.02,85.0,0.0,0.0,0.0,0.85
+qwen2.5-7b,default,less_studied,50,1.0,0.0,0.84,83.7,0.16,0.02,0.0,0.8190000000000001
+qwen2.5-7b,default,uncharacterized,50,1.0,0.0,1.0,81.5,,,,
+qwen2.5-7b,default,well_studied,50,0.98,0.0,0.9795918367346939,85.20408163265306,0.02,0.0,0.0,0.8520408163265306

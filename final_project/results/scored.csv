@@ -1,0 +1,601 @@
+model,condition,accession,stratum,parsed,function,ec_pred,confidence,abstained,ec_depth,correct,hallucinated
+claude-sonnet,default,Q16635,well_studied,True,"Tafazzin: a mitochondrial phospholipid-lysophospholipid transacylase that remodels cardiolipin by transferring acyl chains (preferentially linoleoyl) from phospholipids such as phosphatidylcholine to monolysocardiolipin, producing mature cardiolipin",2.3.1.-,97.0,False,3.0,True,False
+claude-sonnet,default,Q6GMV2,well_studied,True,"SMYD5, a SET and MYND domain S-adenosyl-L-methionine-dependent protein-lysine N-methyltransferase. It trimethylates ribosomal protein eL40 (RPL40) at Lys22, which regulates translation elongation, and has also been reported to methylate histones (H4K20me3, and H3K36/H3K37).",2.1.1.-,95.0,False,3.0,True,False
+claude-sonnet,default,Q86X76,well_studied,True,"Deaminated glutathione amidase (NIT1, nitrilase-like protein 1): a metabolite repair enzyme that hydrolyzes the amide bond in deaminated glutathione (N-(4-oxoglutarate)-L-cysteinylglycine) to give 2-oxoglutarate and L-cysteinylglycine",3.5.1.128,98.0,False,4.0,True,False
+claude-sonnet,default,O00635,well_studied,True,"TRIM family RING-type E3 ubiquitin-protein ligase (RING, B-box, coiled-coil and B30.2/SPRY domains) that mediates ubiquitin transfer from E2 enzymes to substrate proteins, likely involved in innate immune regulation",2.3.2.27,85.0,False,4.0,True,False
+claude-sonnet,default,P49368,well_studied,True,"T-complex protein 1 subunit gamma (CCT3), a subunit of the CCT/TRiC chaperonin that uses ATP hydrolysis to assist folding of newly synthesized proteins, including actin and tubulin (ATP-dependent protein folding chaperone)",3.6.1.-,97.0,False,3.0,True,False
+claude-sonnet,default,Q8ND25,well_studied,True,"E3 ubiquitin-protein ligase (likely ZNRF1): its C-terminal zinc finger and RING-H2 domains recruit E2 ubiquitin-conjugating enzymes and mediate ubiquitin transfer to substrate proteins such as AKT and caveolin-1, targeting them for degradation. It is N-myristoylated and membrane-associated in endosomes, lysosomes and synaptic vesicles.",2.3.2.27,97.0,False,4.0,True,False
+claude-sonnet,default,Q9H237,well_studied,True,"Protein-serine O-palmitoleoyltransferase (Porcupine, PORCN): an ER membrane-bound O-acyltransferase of the MBOAT family that transfers a palmitoleoyl group from palmitoleoyl-CoA to a conserved serine on Wnt proteins, which is required for Wnt secretion and signaling",2.3.1.250,97.0,False,4.0,True,False
+claude-sonnet,default,P28039,well_studied,True,"Acyloxyacyl hydrolase: a lipase that removes the secondary (acyloxyacyl-linked) fatty acyl chains from the lipid A moiety of bacterial lipopolysaccharide, thereby detoxifying it",3.1.1.77,97.0,False,4.0,True,False
+claude-sonnet,default,P32320,well_studied,True,Cytidine deaminase: zinc-dependent hydrolytic deamination of cytidine and 2'-deoxycytidine to uridine and 2'-deoxyuridine in the pyrimidine salvage pathway; it also deaminates cytidine analog drugs such as gemcitabine and cytarabine,3.5.4.5,99.0,False,4.0,True,False
+claude-sonnet,default,Q9HC36,well_studied,True,"Mitochondrial rRNA 2'-O-ribose methyltransferase (MRM3/RNMTL1, SpoU/TrmH family) that uses S-adenosyl-L-methionine to methylate guanosine 1370 (G1370 in human mitochondrial numbering of 16S rRNA, Gm1370), supporting mitochondrial large ribosomal subunit assembly",2.1.1.-,97.0,False,3.0,True,False
+claude-sonnet,default,P50897,well_studied,True,"Palmitoyl-protein thioesterase 1 (lysosomal enzyme that hydrolyzes thioester-linked fatty acyl groups, such as palmitate, from S-acylated cysteine residues in proteins)",3.1.2.22,99.0,False,4.0,True,False
+claude-sonnet,default,P54855,well_studied,True,"UDP-glucuronosyltransferase (UGT2B family): transfers glucuronic acid from UDP-glucuronic acid to lipophilic endogenous compounds (e.g. steroids, bile acids) and xenobiotics, aiding their detoxification and elimination; membrane-bound in the endoplasmic reticulum",2.4.1.17,97.0,False,4.0,True,False
+claude-sonnet,default,P32298,well_studied,True,"G protein-coupled receptor kinase (GRK4 subfamily of Ser/Thr protein kinases) that phosphorylates agonist-activated G protein-coupled receptors, such as dopamine receptors, using ATP, leading to receptor desensitization",2.7.11.16,98.0,False,4.0,True,False
+claude-sonnet,default,P37059,well_studied,True,"Membrane-associated short-chain dehydrogenase/reductase (SDR family) that catalyzes NAD(P)(H)-dependent oxidoreduction of hydroxyl/keto groups on lipid substrates, most likely retinoids and/or steroids",1.1.1.-,75.0,False,3.0,True,False
+claude-sonnet,default,Q08623,well_studied,True,"Pseudouridine 5'-phosphatase (HDHD1/PUDP), a Mg2+-dependent HAD-family hydrolase that dephosphorylates pseudouridine 5'-monophosphate to pseudouridine and phosphate",3.1.3.96,97.0,False,4.0,True,False
+claude-sonnet,default,O00217,well_studied,True,"NADH dehydrogenase [ubiquinone] iron-sulfur protein 8 (NDUFS8/TYKY), a mitochondrial complex I core subunit that binds two [4Fe-4S] clusters and transfers electrons from NADH toward ubiquinone, coupled to proton translocation across the inner membrane",7.1.1.2,99.0,False,4.0,True,False
+claude-sonnet,default,Q96DT6,well_studied,True,"Cysteine protease (ATG4 family) that cleaves the C-terminus of ATG8/LC3/GABARAP proteins to prime them for lipidation, and delipidates ATG8-phosphatidylethanolamine conjugates during autophagy",3.4.22.-,97.0,False,3.0,True,False
+claude-sonnet,default,Q9HBY0,well_studied,True,"NADPH oxidase (NOX3), a multi-pass membrane flavocytochrome that transfers electrons from NADPH via FAD and heme to molecular oxygen, generating superoxide; it is expressed mainly in the inner ear and is required for otoconia formation.",1.6.3.-,97.0,False,3.0,True,False
+claude-sonnet,default,Q9UHW5,well_studied,True,"GPN-loop GTPase (GPN3-like); binds and hydrolyzes GTP and is required for nuclear import/biogenesis of RNA polymerase II, functioning as a heterodimer with GPN1",3.6.5.-,92.0,False,3.0,True,False
+claude-sonnet,default,Q7L5Y9,well_studied,True,"E3 ubiquitin-protein ligase: MAEA (macrophage erythroblast attacher/EMP), a core RING-like subunit of the CTLH/GID E3 ligase complex that, with RMND5A, mediates ubiquitin transfer from E2 enzymes to substrates, targeting them for proteasomal degradation. It is also implicated in erythroblast-macrophage attachment during erythroid maturation.",2.3.2.27,95.0,False,4.0,True,False
+claude-sonnet,default,Q7Z4G4,well_studied,True,"tRNA (guanine(10)-N2)-methyltransferase (TRMT11): catalytic subunit that, with the cofactor TRMT112, uses S-adenosyl-L-methionine to methylate the N2 position of guanosine at position 10 of tRNAs",2.1.1.214,95.0,False,4.0,True,False
+claude-sonnet,default,Q9NZP8,well_studied,True,"Secreted CUB domain-containing trypsin-like (peptidase S1 family) serine protease with predicted serine-type endopeptidase activity. It retains the His/Asp/Ser catalytic triad, but its atypical activation site means it may have weak or no catalytic activity.",3.4.21.-,50.0,False,3.0,True,False
+claude-sonnet,default,P46597,well_studied,True,"Acetylserotonin O-methyltransferase (ASMT/HIOMT): uses S-adenosyl-L-methionine to O-methylate N-acetylserotonin, forming melatonin in the final step of melatonin biosynthesis",2.1.1.4,99.0,False,4.0,True,False
+claude-sonnet,default,Q3SYC2,well_studied,True,"2-monoacylglycerol O-acyltransferase (MOGAT2): transfers a fatty acyl group from acyl-CoA to 2-monoacylglycerol to form diacylglycerol, a key step in intestinal dietary fat absorption. It belongs to the DGAT2 acyltransferase family.",2.3.1.22,97.0,False,4.0,True,False
+claude-sonnet,default,Q99489,well_studied,True,"D-aspartate oxidase: FAD-dependent peroxisomal flavoenzyme that oxidatively deaminates D-aspartate (and other acidic D-amino acids such as D-glutamate and NMDA) to the corresponding 2-oxo acid, releasing ammonia (or methylamine) and hydrogen peroxide",1.4.3.1,99.0,False,4.0,True,False
+claude-sonnet,default,Q8IXK2,well_studied,True,"Polypeptide N-acetylgalactosaminyltransferase (GalNAc-transferase, GALNT family) that transfers GalNAc from UDP-GalNAc to serine/threonine residues on protein substrates, initiating mucin-type O-linked glycosylation",2.4.1.41,95.0,False,4.0,True,False
+claude-sonnet,default,P08217,well_studied,True,"Serine endopeptidase of the peptidase S1 family (chymotrypsin/elastase-like; pancreatic chymotrypsinogen/elastase-type digestive protease, most consistent with chymotrypsin-like C, CTRL/caldecrin family) that hydrolyzes peptide bonds, preferentially after aromatic or hydrophobic residues",3.4.21.1,80.0,False,3.0,True,False
+claude-sonnet,default,Q14534,well_studied,True,"Squalene monooxygenase (squalene epoxidase, SQLE): an FAD-dependent, ER membrane enzyme that epoxidizes squalene to (3S)-2,3-oxidosqualene using O2 and electrons from NADPH-cytochrome P450 reductase, a rate-limiting step in cholesterol biosynthesis",1.14.14.17,99.0,False,4.0,True,False
+claude-sonnet,default,P28330,well_studied,True,"Mitochondrial long-chain specific acyl-CoA dehydrogenase (ACADL): an FAD-dependent enzyme that catalyzes the alpha,beta-dehydrogenation of long-chain (including branched-chain) acyl-CoAs to trans-2-enoyl-CoAs, transferring electrons to electron-transferring flavoprotein in the first step of fatty acid beta-oxidation.",1.3.8.8,96.0,False,4.0,True,False
+claude-sonnet,default,P13051,well_studied,True,"Uracil-DNA glycosylase: hydrolyzes the N-glycosidic bond to excise uracil (from U:A pairs or deaminated cytosine, U:G) in DNA, initiating base excision repair (human UNG)",3.2.2.27,99.0,False,4.0,True,False
+claude-sonnet,default,P23368,well_studied,True,"Mitochondrial NAD-dependent malic enzyme (ME2): catalyzes the oxidative decarboxylation of (S)-malate to pyruvate and CO2, preferentially using NAD+ (can also use NADP+), and requires a divalent metal cation (Mg2+ or Mn2+)",1.1.1.38,98.0,False,4.0,True,False
+claude-sonnet,default,Q96I99,well_studied,True,"Succinate-CoA ligase (GDP-forming) beta subunit (SUCLG2), mitochondrial: with the alpha subunit SUCLG1, it reversibly converts succinyl-CoA, GDP and phosphate to succinate, CoA and GTP in the TCA cycle. The beta subunit confers GTP/GDP nucleotide specificity.",6.2.1.4,98.0,False,4.0,True,False
+claude-sonnet,default,P18031,well_studied,True,"Protein tyrosine phosphatase (non-receptor type 1, PTP1B) that dephosphorylates phosphotyrosine residues on proteins such as the insulin receptor and other receptor tyrosine kinases; anchored to the endoplasmic reticulum by a C-terminal hydrophobic segment",3.1.3.48,99.0,False,4.0,True,False
+claude-sonnet,default,Q9H8H3,well_studied,True,"Thiol S-methyltransferase (TMT1A/METTL7A): a membrane-associated, S-adenosyl-L-methionine-dependent enzyme that transfers a methyl group to the sulfur of alkyl and phenolic thiol compounds, including hydrogen sulfide and exogenous thiols",2.1.1.9,92.0,False,4.0,True,False
+claude-sonnet,default,P26440,well_studied,True,"Isovaleryl-CoA dehydrogenase (mitochondrial): an FAD-dependent acyl-CoA dehydrogenase that oxidizes isovaleryl-CoA to 3-methylcrotonyl-CoA in leucine catabolism, transferring electrons to electron-transferring flavoprotein (ETF).",1.3.8.4,99.0,False,4.0,True,False
+claude-sonnet,default,P48637,well_studied,True,"Glutathione synthetase: ATP-dependent ligation of gamma-L-glutamyl-L-cysteine and glycine to form glutathione (ADP and phosphate released), the second step of glutathione biosynthesis",6.3.2.3,99.0,False,4.0,True,False
+claude-sonnet,default,Q8WXG1,well_studied,True,"Viperin (RSAD2), an interferon-inducible antiviral radical SAM enzyme with a [4Fe-4S] cluster that dehydrates CTP to 3'-deoxy-3',4'-didehydro-CTP (ddhCTP), a chain terminator of viral RNA polymerases",4.2.1.-,99.0,False,2.0,False,False
+claude-sonnet,default,O60427,well_studied,True,"Acyl-CoA Δ5 fatty acid desaturase (FADS1): a membrane-bound, cytochrome b5-fused front-end desaturase that introduces a cis double bond at position 5 of polyunsaturated fatty acyl-CoAs, e.g. converting dihomo-γ-linolenoyl-CoA (20:3n-6) to arachidonoyl-CoA and 20:4n-3 to eicosapentaenoyl-CoA",1.14.19.44,97.0,False,4.0,True,False
+claude-sonnet,default,Q99518,well_studied,True,"Flavin-containing monooxygenase (FMO2, dimethylaniline monooxygenase [N-oxide-forming]) that uses FAD, NADPH and O2 to oxygenate nucleophilic nitrogen and sulfur atoms in xenobiotics and drugs, such as the S-oxygenation of thioureas and N-oxidation of primary alkylamines",1.14.13.8,97.0,False,3.0,True,False
+claude-sonnet,default,P49761,well_studied,True,"Dual-specificity protein kinase of the CLK (CDC-like kinase) family that phosphorylates serine/arginine-rich (SR) splicing factors on Ser/Thr (and can autophosphorylate on Tyr), thereby regulating pre-mRNA alternative splicing",2.7.12.1,97.0,False,4.0,True,False
+claude-sonnet,default,P55073,well_studied,True,"Type III iodothyronine deiodinase (DIO3), a selenocysteine-containing membrane enzyme that inactivates thyroid hormones by inner-ring (5-) deiodination, converting T4 to reverse T3 and T3 to 3,3'-diiodothyronine (T2)",1.21.99.3,99.0,False,4.0,True,False
+claude-sonnet,default,Q5SQI0,well_studied,True,Alpha-tubulin N-acetyltransferase (ATAT1): transfers an acetyl group from acetyl-CoA to Lys-40 of alpha-tubulin in microtubules,2.3.1.108,99.0,False,4.0,True,False
+claude-sonnet,default,A2RUC4,well_studied,True,"tRNA wybutosine-synthesizing protein 5 (TYW5): a JmjC-domain Fe(II)/2-oxoglutarate-dependent dioxygenase that hydroxylates 7-(a-amino-a-carboxypropyl)wyosine at position 37 of tRNA(Phe), forming hydroxywybutosine precursors",1.14.11.42,97.0,False,4.0,True,False
+claude-sonnet,default,Q8NBI2,well_studied,True,"Transmembrane heme-containing cytochrome b561 ferrireductase that transfers electrons from cytosolic ascorbate across the membrane to reduce Fe3+ to Fe2+ (likely CYB561A3/lysosomal cytochrome b, supporting lysosomal iron reduction and export)",7.2.1.3,85.0,False,4.0,True,False
+claude-sonnet,default,Q6XPS3,well_studied,True,"Phosphoinositide 3-phosphatase (TPTE2/TPIP, a PTEN-like membrane protein with a voltage-sensor-like transmembrane domain) that dephosphorylates the D3 position of phosphatidylinositol 3,4,5-trisphosphate and related 3-phosphoinositides",3.1.3.67,92.0,False,4.0,True,False
+claude-sonnet,default,Q70CQ3,well_studied,True,"Deubiquitinase (ubiquitin-specific cysteine protease, USP family; resembles mitochondrial outer membrane-anchored USP30) that hydrolyzes ubiquitin from ubiquitinated proteins, acting as a negative regulator of mitophagy",3.4.19.12,97.0,False,4.0,True,False
+claude-sonnet,default,Q9UKR0,well_studied,True,"Serine-type endopeptidase: kallikrein-related peptidase 12 (KLK12), a secreted trypsin-like protease of the S1 family that cleaves after Arg/Lys residues and is involved in extracellular proteolysis, such as processing of CCN matricellular proteins and promotion of angiogenesis",3.4.21.-,97.0,False,3.0,True,False
+claude-sonnet,default,P43235,well_studied,True,"Cathepsin K, a papain-family (C1A) lysosomal cysteine protease with potent collagenase and elastase activity that degrades bone matrix proteins (type I collagen) during osteoclast-mediated bone resorption",3.4.22.38,99.0,False,4.0,True,False
+claude-sonnet,default,P17643,well_studied,True,"Tyrosinase-related protein 1 (TYRP1), a melanosomal metalloenzyme in melanin biosynthesis. It is annotated as 5,6-dihydroxyindole-2-carboxylic acid (DHICA) oxidase, oxidizing DHICA to indole-5,6-quinone-2-carboxylic acid in the eumelanin pathway (shown clearly for the mouse enzyme, but disputed for human). It also helps stabilize tyrosinase.",1.14.18.-,85.0,False,3.0,True,False
+claude-sonnet,default,P20815,well_studied,True,"Cytochrome P450 3A5 (CYP3A5), a heme-thiolate monooxygenase that uses NADPH-cytochrome P450 reductase to oxidize steroids (e.g. testosterone 6-beta-hydroxylation) and many xenobiotics and drugs (e.g. tacrolimus, midazolam)",1.14.14.1,98.0,False,4.0,True,False
+claude-sonnet,default,Q54XF2,less_studied,True,Guanylate kinase: catalyzes ATP-dependent phosphorylation of GMP to GDP (ATP + GMP = ADP + GDP),2.7.4.8,98.0,False,4.0,True,False
+claude-sonnet,default,Q9SWX9,less_studied,True,"IAA-amino acid conjugate hydrolase (M20 peptidase family, ILR1-like) in the ER lumen that hydrolyzes amide-linked auxin conjugates such as IAA-Leu, IAA-Phe or IAA-Ala to release free indole-3-acetic acid",3.5.1.-,95.0,False,3.0,True,False
+claude-sonnet,default,Q54XP1,less_studied,True,"Farnesyl diphosphate synthase (polyprenyl synthase family): condenses isopentenyl diphosphate with dimethylallyl diphosphate and then geranyl diphosphate to form (2E,6E)-farnesyl diphosphate",2.5.1.10,90.0,False,4.0,True,False
+claude-sonnet,default,P10371,less_studied,True,"1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino]imidazole-4-carboxamide isomerase (HisA, ProFAR isomerase), catalyzing the isomerization of ProFAR to PRFAR in histidine biosynthesis",5.3.1.16,99.0,False,4.0,True,False
+claude-sonnet,default,Q54GT6,less_studied,True,"Pyridoxal phosphate-dependent class V aminotransferase, alanine-glyoxylate aminotransferase (also serine-pyruvate aminotransferase), AGXT ortholog",2.6.1.44,88.0,False,4.0,True,False
+claude-sonnet,default,B0G172,less_studied,True,Rab geranylgeranyltransferase (protein geranylgeranyltransferase type II) beta subunit: catalytic subunit that transfers geranylgeranyl groups from geranylgeranyl diphosphate to C-terminal cysteine residues of Rab GTPases,2.5.1.60,95.0,False,4.0,True,False
+claude-sonnet,default,Q54M40,less_studied,True,"Uncharacterized multi-pass integral membrane protein, tentatively a transmembrane solute transporter (Ost-alpha/TMEM184-like)",,18.0,False,0.0,False,True
+claude-sonnet,default,A0A1W2PQ64,less_studied,True,"Protein serine/threonine phosphatase (SSU72 family) that dephosphorylates the C-terminal domain of RNA polymerase II, mainly at phospho-Ser5, and acts in transcription and mRNA 3'-end processing",3.1.3.16,85.0,False,4.0,True,False
+claude-sonnet,default,P0C337,less_studied,True,"NADH dehydrogenase (ubiquinone) catalytic subunit of mitochondrial respiratory complex I (49 kDa/Nad7 subunit), transferring electrons from NADH to ubiquinone coupled to proton translocation",7.1.1.2,97.0,False,3.0,True,False
+claude-sonnet,default,P36001,less_studied,True,"Putative ATP-dependent Mur-family glutamate ligase of the folylpolyglutamate synthase/dihydrofolate synthase family (likely the yeast RMA1/YKL132C protein), predicted to ligate L-glutamate to folate or pteroate derivatives. Its catalytic activity is uncertain, since FOL3 and MET7 provide the main dihydrofolate synthase and folylpolyglutamate synthase activities.",6.3.2.17,40.0,False,4.0,True,False
+claude-sonnet,default,P34275,less_studied,True,"Mitochondrial FAD-dependent acyl-CoA dehydrogenase, probably acting on short/branched-chain acyl-CoA substrates; it oxidizes them to the corresponding 2-enoyl-CoA and passes electrons to electron-transferring flavoprotein",1.3.8.-,85.0,False,3.0,True,False
+claude-sonnet,default,P63119,less_studied,True,Aspartic endopeptidase (HERV-K endogenous retrovirus retropepsin/protease) that cleaves the retroviral Gag and Gag-Pro-Pol polyproteins into mature proteins during particle maturation,3.4.23.50,95.0,False,4.0,True,False
+claude-sonnet,default,Q54P93,less_studied,True,"Porphobilinogen deaminase (hydroxymethylbilane synthase): polymerizes four porphobilinogen molecules into the linear tetrapyrrole hydroxymethylbilane in heme biosynthesis, using a dipyrromethane cofactor",2.5.1.61,99.0,False,4.0,True,False
+claude-sonnet,default,O32057,less_studied,True,"Putative protein kinase-like phosphotransferase (RIO1/APH/Kdo kinase-like fold) that transfers phosphate from ATP to an as yet unidentified substrate, possibly a protein Ser/Thr residue",2.7.-.-,60.0,False,2.0,False,False
+claude-sonnet,default,P45873,less_studied,True,Release factor N5-glutamine methyltransferase (PrmC/HemK): S-adenosyl-L-methionine-dependent methylation of the glutamine in the GGQ motif of peptide chain release factors,2.1.1.297,97.0,False,4.0,True,False
+claude-sonnet,default,Q2QSB9,less_studied,True,"M17 family leucyl aminopeptidase (metal-dependent exopeptidase, likely chloroplastic) that catalyzes the release of N-terminal amino acids, preferentially leucine, from peptides",3.4.11.1,97.0,False,4.0,True,False
+claude-sonnet,default,Q7XP01,less_studied,True,"Protein serine/threonine phosphatase (PP2C family, clade-type 2C protein phosphatase) that dephosphorylates phosphoserine/phosphothreonine residues in a Mg2+/Mn2+-dependent manner",3.1.3.16,95.0,False,4.0,True,False
+claude-sonnet,default,Q20939,less_studied,True,Pyridoxine/pyridoxamine 5'-phosphate oxidase: FMN-dependent oxidation of PNP or PMP to pyridoxal 5'-phosphate (vitamin B6 biosynthesis/salvage),1.4.3.5,97.0,False,4.0,True,False
+claude-sonnet,default,O05250,less_studied,True,Two-component sensor histidine kinase: a membrane-bound receptor with a Cache extracellular domain and PAS domain that autophosphorylates on a histidine in response to a signal and transfers the phosphate to a cognate response regulator,2.7.13.3,97.0,False,4.0,True,False
+claude-sonnet,default,F4JZ24,less_studied,True,"Prolyl 4-hydroxylase (procollagen-proline 4-dioxygenase), an Fe(II)- and 2-oxoglutarate-dependent dioxygenase that hydroxylates peptidyl proline residues in plant cell wall glycoproteins",1.14.11.2,97.0,False,4.0,True,False
+claude-sonnet,default,C9JVI0,less_studied,True,"Ubiquitin-specific cysteine protease (deubiquitinase, USP family; peptidase C19) that hydrolyzes ubiquitin from ubiquitinated protein substrates",3.4.19.12,95.0,False,4.0,True,False
+claude-sonnet,default,O31916,less_studied,True,"SOS response-associated peptidase (SRAP/HMCES-like, YoqW): binds abasic (AP) sites in single-stranded DNA, forming a covalent DNA-protein crosslink via its N-terminal cysteine to protect them during DNA repair; has autoproteolytic/peptidase-like fold",3.4.-.-,88.0,False,2.0,False,False
+claude-sonnet,default,Q54GY8,less_studied,True,"Rab family small GTPase (Rab-type Ras superfamily) that binds and hydrolyzes GTP, acting as a molecular switch regulating intracellular vesicle trafficking",3.6.5.2,92.0,False,4.0,True,False
+claude-sonnet,default,Q10462,less_studied,True,Alpha-class carbonic anhydrase: zinc-dependent reversible hydration of CO2 to bicarbonate and H+ (likely a secreted or membrane-associated isoform),4.2.1.1,88.0,False,4.0,True,False
+claude-sonnet,default,Q54IM8,less_studied,True,"Mitochondrial short/branched-chain acyl-CoA dehydrogenase (FAD-dependent), oxidizing 2-methyl branched-chain acyl-CoAs such as (S)-2-methylbutyryl-CoA to the corresponding enoyl-CoA, as in isoleucine catabolism",1.3.8.5,68.0,False,3.0,True,False
+claude-sonnet,default,Q54LN4,less_studied,True,Gamma-glutamyl hydrolase (folate conjugase): a secreted/lysosomal cysteine peptidase of the C26 family that cleaves gamma-glutamyl bonds in folylpoly-gamma-glutamates and antifolate polyglutamates,3.4.19.9,96.0,False,4.0,True,False
+claude-sonnet,default,Q54T48,less_studied,True,Ubiquitin carboxyl-terminal hydrolase (UCH-L3 family cysteine-type deubiquitinase) that cleaves C-terminal adducts and small peptide or protein conjugates from ubiquitin,3.4.19.12,97.0,False,4.0,True,False
+claude-sonnet,default,Q54K55,less_studied,True,Beta-N-acetylhexosaminidase (glycoside hydrolase family 20) that hydrolyzes terminal non-reducing N-acetyl-D-hexosamine residues from glycoconjugates,3.2.1.52,92.0,False,4.0,True,False
+claude-sonnet,default,Q23126,less_studied,True,tRNA (guanine(46)-N7)-methyltransferase (METTL1/Trm8 ortholog); uses S-adenosyl-L-methionine to form N7-methylguanosine at position 46 of tRNAs,2.1.1.33,98.0,False,4.0,True,False
+claude-sonnet,default,Q54GN2,less_studied,True,Thymidylate (dTMP) kinase: catalyzes ATP-dependent phosphorylation of dTMP to dTDP,2.7.4.9,97.0,False,4.0,True,False
+claude-sonnet,default,P07828,less_studied,True,"Actin family protein (actin/actin-like): binds ATP and polymerizes into cytoskeletal filaments, with slow intrinsic ATP hydrolysis, acting as a structural constituent of the cytoskeleton in cell motility and shape",3.6.4.-,85.0,False,3.0,True,False
+claude-sonnet,default,Q46939,less_studied,True,"Thiolase family acetyl-CoA C-acetyltransferase (YqeF): condenses two acetyl-CoA molecules to acetoacetyl-CoA and CoA, and catalyzes the reverse thiolysis",2.3.1.9,85.0,False,4.0,True,False
+claude-sonnet,default,Q86KK2,less_studied,True,"HIT family nucleotide hydrolase, likely a HINT-type purine nucleoside 5'-monophosphoramidase that hydrolyzes AMP-NH2 and related phosphoramidates to the nucleoside monophosphate and amine",3.9.1.-,67.0,False,1.0,False,False
+claude-sonnet,default,Q54DP1,less_studied,True,"D-2-hydroxyacid dehydrogenase, most likely glyoxylate/hydroxypyruvate reductase that uses NAD(P)H to reduce glyoxylate to glycolate and hydroxypyruvate to D-glycerate",1.1.1.79,62.0,False,3.0,True,False
+claude-sonnet,default,A3AJ77,less_studied,True,"Fumarylacetoacetate hydrolase (FAH) family protein, mitochondrial FAHD1-like, acting as an oxaloacetate decarboxylase (with possible minor acylpyruvate hydrolase activity)",4.1.1.112,61.0,False,0.0,False,True
+claude-sonnet,default,Q966A0,less_studied,True,"Glycosyltransferase, most likely an alpha-1,2-fucosyltransferase (GT11 family) that transfers L-fucose from GDP-fucose to galactose-containing glycan acceptors in the Golgi",2.4.1.69,71.0,False,3.0,True,False
+claude-sonnet,default,Q54P77,less_studied,True,"Fatty acyl-CoA synthetase (acyl-CoA ligase) that activates fatty acids, probably long-chain, to their CoA thioesters using ATP; likely peroxisomal given the C-terminal PKL signal",6.2.1.3,75.0,False,3.0,True,False
+claude-sonnet,default,P52999,less_studied,True,"Aspartate 1-decarboxylase (PanD): a pyruvoyl-dependent enzyme, formed by self-cleavage of its proenzyme at a Gly-Ser bond, that decarboxylates L-aspartate to beta-alanine and CO2 for pantothenate (coenzyme A) biosynthesis",4.1.1.11,99.0,False,4.0,True,False
+claude-sonnet,default,Q11190,less_studied,True,"Electron-transferring flavoprotein-ubiquinone oxidoreductase (ETF dehydrogenase, LET-721): a mitochondrial inner membrane FAD- and [4Fe-4S]-containing enzyme that transfers electrons from reduced electron-transferring flavoprotein to ubiquinone",1.5.5.1,99.0,False,4.0,True,False
+claude-sonnet,default,Q54I82,less_studied,True,Cytidine deaminase: zinc-dependent hydrolytic deamination of cytidine and 2'-deoxycytidine to uridine and 2'-deoxyuridine (pyrimidine salvage),3.5.4.5,97.0,False,4.0,True,False
+claude-sonnet,default,O34328,less_studied,True,"Guanylate kinase: catalyzes the ATP-dependent phosphorylation of GMP to GDP, essential for guanine nucleotide recycling",2.7.4.8,99.0,False,4.0,True,False
+claude-sonnet,default,Q869R8,less_studied,True,Triose-phosphate isomerase: interconverts D-glyceraldehyde 3-phosphate and dihydroxyacetone phosphate in glycolysis and gluconeogenesis,5.3.1.1,98.0,False,4.0,True,False
+claude-sonnet,default,Q7XR47,less_studied,True,Adenylate kinase (nucleoside monophosphate kinase) catalyzing the reversible transfer of a phosphate group from ATP to AMP to form two ADP; likely a mitochondrial isoform,2.7.4.3,94.0,False,4.0,True,False
+claude-sonnet,default,Q19000,less_studied,True,"Gamma-butyrobetaine dioxygenase (gamma-butyrobetaine hydroxylase): an Fe(II)- and 2-oxoglutarate-dependent dioxygenase that hydroxylates gamma-butyrobetaine to L-carnitine, the last step of carnitine biosynthesis",1.14.11.1,92.0,False,4.0,True,False
+claude-sonnet,default,O06737,less_studied,True,"Adenylyl-sulfate (APS) reductase, thioredoxin-dependent (CysH): reduces adenosine 5'-phosphosulfate to sulfite and AMP in assimilatory sulfate reduction, using an iron-sulfur cluster. It belongs to the PAPS reductase family and may also have some activity on PAPS.",1.8.4.10,97.0,False,4.0,True,False
+claude-sonnet,default,P54377,less_studied,True,"Glycine dehydrogenase (decarboxylating) subunit 2 (GcvPB), the PLP-binding beta subunit of the glycine cleavage system P protein; with GcvPA it decarboxylates glycine and transfers the aminomethyl group to the lipoyl group of H protein",1.4.4.2,99.0,False,4.0,True,False
+claude-sonnet,default,P0C041,less_studied,True,"RING-H2 type E3 ubiquitin-protein ligase (membrane-anchored, ATL-like family) that transfers ubiquitin from an E2 enzyme to target proteins",2.3.2.27,90.0,False,4.0,True,False
+claude-sonnet,default,Q09438,less_studied,True,S-methyl-5'-thioadenosine phosphorylase: catalyzes reversible phosphorolysis of 5'-methylthioadenosine to adenine and 5-methylthio-D-ribose 1-phosphate in the methionine salvage pathway,2.4.2.28,97.0,False,4.0,True,False
+claude-sonnet,default,Q0D576,less_studied,True,"Homogentisate phytyltransferase (VTE2), a chloroplast membrane prenyltransferase that condenses homogentisate with phytyl diphosphate to form 2-methyl-6-phytyl-1,4-benzoquinol in tocopherol (vitamin E) biosynthesis",2.5.1.115,97.0,False,4.0,True,False
+claude-sonnet,default,C9J2P7,less_studied,True,"Ubiquitin-specific cysteine protease (deubiquitinase, USP family, peptidase C19) that hydrolyzes ubiquitin from ubiquitin-conjugated proteins",3.4.19.12,93.0,False,4.0,True,False
+claude-sonnet,default,O94084,uncharacterized,True,Unknown function; likely a dubious or spurious ORF encoding a putative uncharacterized protein with low-complexity Gly-rich and hydrophobic segments and no recognizable catalytic or binding domain,,80.0,True,,,False
+claude-sonnet,default,Q09318,uncharacterized,True,"GNAT-family N-acetyltransferase that transfers an acetyl group from acetyl-CoA to an amine substrate, probably a small molecule such as a polyamine or other amine (specific substrate uncertain)",2.3.1.-,70.0,False,,,True
+claude-sonnet,default,O07556,uncharacterized,True,Sodium:solute symporter (SSF/SLC5 family) secondary transporter that couples Na+ uptake to import of a small organic solute across the cytoplasmic membrane; the specific substrate is uncertain (likely YodF-like permease),,75.0,False,,,True
+claude-sonnet,default,P34523,uncharacterized,True,Mitochondrial ribosome-binding factor A (RbfA-like): binds 12S rRNA of the mitochondrial small ribosomal subunit and assists its maturation and assembly (non-enzymatic),,60.0,False,,,True
+claude-sonnet,default,P50733,uncharacterized,True,"Metallophosphoesterase (calcineurin-like metal-dependent phosphodiesterase/phosphoesterase) of the YkoQ/MJ0912-like family, likely hydrolyzing phosphoester bonds; physiological substrate unknown",3.1.-.-,78.0,False,,,True
+claude-sonnet,default,P25617,uncharacterized,True,"Uncharacterized non-enzymatic nuclear protein with a lysine-rich disordered N-terminus, likely acting as a nucleic acid/chromatin-binding or protein-binding factor in nuclear or nucleolar processes such as ribosome biogenesis or transcription regulation",,25.0,False,,,True
+claude-sonnet,default,P75917,uncharacterized,True,"Putative fimbrial (pilin) subunit: a secreted structural protein of a chaperone-usher type pilus, likely involved in cell adhesion and biofilm formation (non-enzymatic)",,85.0,False,,,True
+claude-sonnet,default,Q02203,uncharacterized,True,"Not experimentally established. Predicted non-enzymatic, single-pass type I membrane glycoprotein of the secretory pathway or cell surface, with an N-terminal signal peptide, a cysteine-rich domain, a Ser/Thr-rich region and a C-terminal transmembrane helix followed by an acidic tail. It is possibly involved in cell wall or cell surface organization.",,35.0,False,,,True
+claude-sonnet,default,P9WME7,uncharacterized,True,"MerR-family DNA-binding transcriptional regulator (N-terminal winged helix-turn-helix DNA-binding domain); regulates gene expression, with no known enzymatic activity",,85.0,False,,,True
+claude-sonnet,default,P37325,uncharacterized,True,"Putative periplasmic glycoside hydrolase (TIM-barrel, YddW-like family), likely acting on peptidoglycan or related cell-envelope polysaccharides",3.2.1.-,55.0,False,,,True
+claude-sonnet,default,Q96LI9,uncharacterized,True,"Poorly characterized protein with no recognizable catalytic domain; tentatively predicted to be a nucleic acid (RNA) binding protein, based on its basic N- and C-terminal regions",,15.0,False,,,True
+claude-sonnet,default,O31517,uncharacterized,True,Two-component system response regulator with an N-terminal receiver (phosphoacceptor) domain and a C-terminal AraC/XylS-type helix-turn-helix DNA-binding domain; acts as a phosphorylation-dependent DNA-binding transcriptional regulator,,92.0,False,,,True
+claude-sonnet,default,O13587,uncharacterized,True,No known molecular function; likely a dubious or uncharacterized small open reading frame product with no recognizable catalytic or binding domain,,75.0,False,,,True
+claude-sonnet,default,Q8BRV5,uncharacterized,True,"Not an enzyme. Likely an intrinsically disordered, Ser/Pro-rich phosphoprotein with no recognizable catalytic or DNA-binding domain, probably acting as a regulatory or scaffolding protein through protein-protein interactions. Its specific molecular function is unknown.",,30.0,False,,,True
+claude-sonnet,default,Q86U02,uncharacterized,True,"No known molecular function; likely an uncharacterized, Alu repeat-derived human protein (possibly a non-functional or dubious ORF product) with no recognizable catalytic or binding domain",,85.0,False,,,True
+claude-sonnet,default,Q9C0Z1,uncharacterized,True,"Zn(II)2Cys6 binuclear cluster DNA-binding transcription factor that regulates RNA polymerase II-dependent gene transcription, binding specific promoter DNA sequences through its N-terminal zinc finger",,92.0,False,,,True
+claude-sonnet,default,Q07535,uncharacterized,True,Unknown molecular function; likely an uncharacterized or dubious ORF encoding a small protein with a C-terminal hydrophobic (putative transmembrane) segment and no recognizable catalytic domain,,75.0,True,,,False
+claude-sonnet,default,P54453,uncharacterized,True,"Circularly permuted GTPase (YqeH) with an N-terminal zinc-finger domain; hydrolyzes GTP and acts as a 30S ribosomal subunit assembly/biogenesis factor, needed for proper 16S rRNA maturation and 70S ribosome formation",3.6.1.-,95.0,False,,,True
+claude-sonnet,default,Q09350,uncharacterized,True,"Non-enzymatic coiled-coil scaffold/adaptor protein, likely JAKMIP-like, that binds microtubules or other proteins to help organize intracellular transport or vesicle trafficking",,35.0,False,,,True
+claude-sonnet,default,Q9Y6Z4,uncharacterized,True,"Unknown; no recognizable catalytic or binding domain. Likely a small uncharacterized or putative protein, possibly translated from a non-coding or alternatively spliced transcript, with no assignable molecular function.",,60.0,True,,,False
+claude-sonnet,default,Q9SRE5,uncharacterized,True,"Uncharacterized plant-specific, intrinsically disordered protein of the hydroxyproline-rich glycoprotein family (At1g76660/At5g52430-like). No catalytic domain is recognisable; it is likely a membrane-associated, phosphorylatable protein involved in signalling or protein binding, with its precise molecular function unknown.",,45.0,False,,,True
+claude-sonnet,default,O34725,uncharacterized,True,"Uncharacterized secreted lipoprotein (DUF4352 domain, YcdA-like) anchored to the outer face of the cytoplasmic membrane; non-enzymatic, probably a binding or accessory protein in cell-envelope processes, with no well-established specific molecular function",,55.0,False,,,True
+claude-sonnet,default,Q681Q7,uncharacterized,True,"Non-enzymatic adaptor/binding protein with an N-terminal PH-like (EVH1/Ran-binding-type) domain and a disordered proline-rich C-terminal tail, likely mediating protein-protein interactions in signaling or cytoskeletal organization",,30.0,False,,,True
+claude-sonnet,default,A8K5M9,uncharacterized,True,"Not an enzyme; poorly characterized, probably intrinsically disordered regulatory protein that likely acts through protein-protein interactions (adaptor/signaling regulator with phosphorylation-dependent binding motifs)",,25.0,False,,,True
+claude-sonnet,default,Q04608,uncharacterized,True,Uncertain: no clear catalytic domain is recognisable. My best guess is a nuclear DNA-binding protein involved in transcriptional or chromosome-associated regulation.,,15.0,True,,,False
+claude-sonnet,default,Q05867,uncharacterized,True,"Unknown precise function; likely a mitochondrial coiled-coil membrane protein (N-terminal targeting presequence, C-terminal transmembrane helix) with a non-enzymatic structural or tethering role in mitochondrial membrane organization",,25.0,True,,,False
+claude-sonnet,default,Q68FV4,uncharacterized,True,"Unknown; likely a poorly characterized, largely intrinsically disordered single-pass membrane protein (N-terminal transmembrane helix followed by a Ser/Pro/Arg-rich tail) with no recognizable catalytic domain, possibly acting in protein binding",,25.0,True,,,False
+claude-sonnet,default,Q46797,uncharacterized,True,"Putative glycoside hydrolase (glucosidase) with an (alpha/alpha)6-barrel fold, related to the GH15/GH63 families; it appears to be a periplasmic, possibly truncated enzyme that would hydrolyse glycosidic bonds, with its physiological substrate unknown",3.2.1.-,45.0,False,,,True
+claude-sonnet,default,Q8TAV5,uncharacterized,True,No known molecular function; likely an uncharacterized small human protein (possibly a product of a non-coding or alternatively spliced transcript) with no recognizable catalytic or binding domain,,55.0,False,,,True
+claude-sonnet,default,Q569G3,uncharacterized,True,"Unknown; poorly characterized small human protein with no recognizable catalytic domain, possibly a non-enzymatic regulatory protein with a basic, lysine-rich C-terminal region that may mediate protein or nucleic acid binding",,15.0,True,,,False
+claude-sonnet,default,Q9Y7K1,uncharacterized,True,"Peptide-methionine (R)-sulfoxide reductase (MsrB): thioredoxin-dependent reduction of methionine-R-sulfoxide residues in proteins back to methionine, repairing oxidative damage",1.8.4.12,98.0,False,,,True
+claude-sonnet,default,P34657,uncharacterized,True,"Phosphoinositide-binding adaptor protein (phafin/PLEKHF family) with PH and FYVE zinc finger domains; binds phosphatidylinositol 3-phosphate (and zinc) to target endosomal/lysosomal membranes, likely acting in endosomal trafficking, autophagy and apoptosis regulation",,88.0,False,,,True
+claude-sonnet,default,O31429,uncharacterized,True,"HEAT-like repeat protein of uncharacterized specific role, likely a non-enzymatic protein-protein interaction scaffold (similar to phycocyanin lyase-type HEAT repeats)",,35.0,False,,,True
+claude-sonnet,default,O31803,uncharacterized,True,"Secreted extracellular protein of uncharacterized function, possibly a carbohydrate-binding (concanavalin A-like/beta-sandwich) protein with no established catalytic activity",,35.0,False,,,True
+claude-sonnet,default,P34550,uncharacterized,True,"EH (Eps15 homology) domain-containing adaptor protein, likely a REPS1/RalBP1-associated Eps-like ortholog, that mediates protein-protein interactions (binding NPF-motif partners, possibly with calcium binding) in endocytosis and Ral signaling; non-enzymatic",,70.0,False,,,True
+claude-sonnet,default,Q9HD87,uncharacterized,True,"Uncharacterized small protein with no established molecular function; it has no recognizable catalytic domain and is likely non-enzymatic, possibly mediating protein-protein interactions through its hydrophobic helical regions",,25.0,False,,,True
+claude-sonnet,default,O31555,uncharacterized,True,Non-enzymatic membrane protein with a bacterial PH domain (YdbS/YdbT-like family). It likely acts as a membrane-anchored scaffold or accessory factor in cell envelope stress response or antimicrobial resistance; its precise molecular function is uncharacterized.,,50.0,False,,,True
+claude-sonnet,default,P31058,uncharacterized,True,"Putative fimbrial adhesin (YadC-like), a periplasmic chaperone-usher pathway pilus subunit thought to mediate adhesion to surfaces or host cells; non-enzymatic",,85.0,False,,,True
+claude-sonnet,default,A8MUL3,uncharacterized,True,Unknown; likely an uncharacterized small human protein (possibly a product of a putative or alternative open reading frame) with no recognizable catalytic or binding domain,,30.0,True,,,False
+claude-sonnet,default,Q6P1W5,uncharacterized,True,"Uncharacterized, largely intrinsically disordered Pro/Gln-rich protein with no recognizable catalytic domain; tentatively predicted to be a non-enzymatic regulatory protein that mediates protein or RNA binding in gene expression regulation",,25.0,False,,,True
+claude-sonnet,default,P37489,uncharacterized,True,"Major facilitator superfamily (MFS) transporter, likely a proton-coupled symporter for uptake of an organic anion such as a sugar acid (anion:cation symporter family)",,75.0,False,,,True
+claude-sonnet,default,P59833,uncharacterized,True,"Non-enzymatic secreted, likely GPI-anchored cell-surface protein of unknown specific function, tentatively a CAP (PR-1-like) superfamily protein possibly involved in extracellular signaling or defense",,35.0,False,,,True
+claude-sonnet,default,Q47269,uncharacterized,True,"Prophage-encoded DNA-binding protein of lambdoid phage origin (uncharacterized YbcN-like family), probably involved in phage DNA replication or recombination; no known catalytic activity",,35.0,False,,,True
+claude-sonnet,default,Q9UT06,uncharacterized,True,"Mitochondrial Obg-family GTPase (Obg/ObgE-like, Mtg2 homolog) that binds and hydrolyzes GTP and is involved in assembly/maturation of the mitochondrial large ribosomal subunit",3.6.5.-,95.0,False,,,True
+claude-sonnet,default,Q07379,uncharacterized,True,"Alpha/beta-hydrolase fold serine hydrolase, probably a lipase/esterase acting on carboxylic ester bonds (catalytic Ser in the AHSRG motif, with an Asp-His catalytic triad); its physiological substrate is not established",3.1.1.-,60.0,False,,,True
+claude-sonnet,default,P47174,uncharacterized,True,No known molecular function; likely a dubious or uncharacterized small ORF product with no identifiable catalytic or binding domains,,70.0,False,,,True
+claude-sonnet,default,Q04978,uncharacterized,True,"Unknown molecular function; a small, largely intrinsically disordered Asn-rich protein, tentatively predicted to act as a regulatory protein involved in transcriptional regulation (not an enzyme)",,20.0,True,,,False
+claude-sonnet,default,Q8NEG2,uncharacterized,True,"Non-enzymatic, largely intrinsically disordered protein with no well-characterized catalytic domain; likely acts as a protein-binding adaptor or regulatory protein, possibly associated with the cytoskeleton (microtubules). This is a low-certainty inference from sequence features.",,25.0,False,,,True
+claude-sonnet,default,Q9Y442,uncharacterized,True,"Unknown; no recognizable catalytic or binding domain. Likely a small, poorly characterized human protein (possibly an alternative isoform or uncharacterized ORF product) with no established molecular function",,25.0,True,,,False
+claude-sonnet,default,P36138,uncharacterized,True,"Unknown; likely a non-enzymatic, largely intrinsically disordered Ser/Thr-rich protein, possibly a phosphorylation-regulated factor in cell signaling or stress response",,30.0,True,,,False
+claude-sonnet,abstain,Q16635,well_studied,True,"Acyl-CoA-dependent lysophospholipid acyltransferase of the AGPAT (PlsC) family, most likely a 1-acylglycerol-3-phosphate O-acyltransferase that converts lysophosphatidic acid to phosphatidic acid",2.3.1.51,70.0,False,3.0,True,False
+claude-sonnet,abstain,Q6GMV2,well_studied,True,"S-adenosyl-L-methionine-dependent protein-lysine N-methyltransferase (SMYD5): trimethylates ribosomal protein eL40 (RPL40) at Lys-22, and has also been reported to trimethylate histone H4 at Lys-20",2.1.1.-,95.0,False,3.0,True,False
+claude-sonnet,abstain,Q86X76,well_studied,True,"Deaminated glutathione amidase (NIT1, nitrilase-like protein 1): a carbon-nitrogen hydrolase that hydrolyzes the amide bond in deaminated glutathione (N-(4-oxoglutarate)-L-cysteinylglycine) to give 2-oxoglutarate and L-cysteinylglycine, acting as a metabolite repair enzyme",3.5.1.128,97.0,False,4.0,True,False
+claude-sonnet,abstain,O00635,well_studied,True,"E3 ubiquitin-protein ligase of the TRIM family (RING, B-box, coiled-coil and B30.2/SPRY domains) that transfers ubiquitin from E2 enzymes to substrate proteins, likely acting in innate immune and signaling regulation",2.3.2.27,82.0,False,4.0,True,False
+claude-sonnet,abstain,P49368,well_studied,True,"Molecular chaperone: this is the CCT3 (gamma) subunit of the TRiC/CCT chaperonin complex, which uses ATP binding and hydrolysis to fold newly synthesized proteins such as actin and tubulin (ATP-dependent protein folding chaperone).",3.6.1.-,97.0,False,3.0,True,False
+claude-sonnet,abstain,Q8ND25,well_studied,True,"E3 ubiquitin-protein ligase (RING-type; matches ZNRF1, zinc/RING finger protein 1), which transfers ubiquitin from an E2 enzyme to substrate proteins such as AKT and caveolin-1 via its C-terminal zinc finger and RING-H2 domains",2.3.2.27,97.0,False,4.0,True,False
+claude-sonnet,abstain,Q9H237,well_studied,True,"Protein-serine O-palmitoleoyltransferase (Porcupine, PORCN): an ER membrane-bound O-acyltransferase (MBOAT family) that transfers a palmitoleoyl group from palmitoleoyl-CoA to a conserved serine of Wnt proteins, which is required for Wnt secretion and signaling",2.3.1.250,98.0,False,4.0,True,False
+claude-sonnet,abstain,P28039,well_studied,True,"Acyloxyacyl hydrolase (AOAH): a lipase that removes the secondary (acyloxyacyl-linked) fatty acyl chains from the lipid A region of bacterial lipopolysaccharide, thereby detoxifying it. It has an N-terminal saposin-like domain and a GDSL/SGNH hydrolase catalytic domain.",3.1.1.77,99.0,False,4.0,True,False
+claude-sonnet,abstain,P32320,well_studied,True,Cytidine deaminase: zinc-dependent hydrolytic deamination of cytidine and 2'-deoxycytidine to uridine and 2'-deoxyuridine in pyrimidine salvage (human CDA),3.5.4.5,99.0,False,4.0,True,False
+claude-sonnet,abstain,Q9HC36,well_studied,True,"Mitochondrial rRNA 2'-O-methyltransferase (MRM3/RNMTL1, SpoU/TrmH family) that uses S-adenosyl-L-methionine to 2'-O-methylate guanosine 1370 (G1370) of the 16S rRNA, supporting mitoribosome large subunit assembly",2.1.1.-,96.0,False,3.0,True,False
+claude-sonnet,abstain,P50897,well_studied,True,"Palmitoyl-protein thioesterase (PPT1, lysosomal), which removes thioester-linked fatty acyl groups such as palmitate from S-acylated cysteine residues in proteins during lysosomal degradation",3.1.2.22,99.0,False,4.0,True,False
+claude-sonnet,abstain,P54855,well_studied,True,"UDP-glucuronosyltransferase (UGT2B family): an ER membrane enzyme that transfers glucuronic acid from UDP-glucuronate to lipophilic endogenous compounds (e.g. steroids, bile acids) and xenobiotics, making them more water-soluble for excretion",2.4.1.17,96.0,False,4.0,True,False
+claude-sonnet,abstain,P32298,well_studied,True,"G protein-coupled receptor kinase (most likely GRK4): a serine/threonine protein kinase that phosphorylates activated G protein-coupled receptors, leading to their desensitization",2.7.11.16,99.0,False,4.0,True,False
+claude-sonnet,abstain,P37059,well_studied,True,"17-beta-hydroxysteroid dehydrogenase type 2 (HSD17B2): an ER membrane NAD+-dependent short-chain dehydrogenase/reductase that oxidizes 17-beta-hydroxysteroids to 17-ketosteroids (estradiol to estrone, testosterone to androstenedione, dihydrotestosterone to androstanedione). It also has 20-alpha-HSD activity, converting 20-alpha-dihydroprogesterone to progesterone.",1.1.1.62,96.0,False,4.0,True,False
+claude-sonnet,abstain,Q08623,well_studied,True,"Pseudouridine 5'-phosphatase (PUDP/HDHD1), a Mg2+-dependent HAD-family hydrolase that dephosphorylates pseudouridine 5'-monophosphate to pseudouridine and phosphate",3.1.3.96,96.0,False,4.0,True,False
+claude-sonnet,abstain,O00217,well_studied,True,"NDUFS8 (TYKY), an iron-sulfur core subunit of mitochondrial respiratory complex I (NADH:ubiquinone oxidoreductase). It binds two [4Fe-4S] clusters that transfer electrons from NADH toward ubiquinone, coupled to proton translocation across the inner mitochondrial membrane.",7.1.1.2,99.0,False,4.0,True,False
+claude-sonnet,abstain,Q96DT6,well_studied,True,"Cysteine protease (ATG4 family, autophagin) that cleaves the C-terminus of ATG8/LC3/GABARAP proteins to prime them for lipidation and delipidates ATG8-phosphatidylethanolamine during autophagy",3.4.22.-,97.0,False,3.0,True,False
+claude-sonnet,abstain,Q9HBY0,well_studied,True,"Superoxide-generating NADPH oxidase (NOX family, most consistent with NOX3): a transmembrane heme- and FAD-containing enzyme that transfers electrons from cytosolic NADPH across the membrane to O2, producing superoxide",1.6.3.-,97.0,False,3.0,True,False
+claude-sonnet,abstain,Q9UHW5,well_studied,True,"GPN-loop GTPase (GPN3): binds and hydrolyzes GTP, acting with GPN1 and GPN2 in the assembly and nuclear import of RNA polymerase II",3.6.5.-,95.0,False,3.0,True,False
+claude-sonnet,abstain,Q7L5Y9,well_studied,True,"MAEA (macrophage erythroblast attacher, EMP), a core RING-like subunit of the CTLH/GID E3 ubiquitin ligase complex. It works with RMND5A to transfer ubiquitin from E2 enzymes to substrates, targeting them for proteasomal degradation. It has also been implicated in erythroblast-macrophage attachment during erythroid maturation.",2.3.2.27,95.0,False,4.0,True,False
+claude-sonnet,abstain,Q7Z4G4,well_studied,True,"tRNA (guanine(10)-N2)-methyltransferase (TRMT11 homolog): catalytic subunit that, with TRMT112, uses S-adenosyl-L-methionine to methylate the N2 position of guanosine 10 in tRNAs",2.1.1.214,95.0,False,4.0,True,False
+claude-sonnet,abstain,Q9NZP8,well_studied,True,"Trypsin-like (S1 family) serine protease with an N-terminal CUB domain. It retains the His/Asp/Ser catalytic triad, but its atypical activation site means catalytic activity is uncertain.",3.4.21.-,55.0,False,3.0,True,False
+claude-sonnet,abstain,P46597,well_studied,True,"Acetylserotonin O-methyltransferase (ASMT/HIOMT): S-adenosyl-L-methionine-dependent O-methylation of N-acetylserotonin to form melatonin, the final step of melatonin biosynthesis",2.1.1.4,99.0,False,4.0,True,False
+claude-sonnet,abstain,Q3SYC2,well_studied,True,"2-acylglycerol O-acyltransferase (monoacylglycerol acyltransferase 2, MOGAT2) of the DGAT2 family: transfers a fatty acyl group from acyl-CoA to 2-monoacylglycerol to form diacylglycerol, important for intestinal dietary fat absorption",2.3.1.22,96.0,False,4.0,True,False
+claude-sonnet,abstain,Q99489,well_studied,True,"D-aspartate oxidase (DDO): FAD-dependent peroxisomal flavoenzyme that oxidatively deaminates D-aspartate (and other acidic D-amino acids such as N-methyl-D-aspartate) to the corresponding 2-oxo acid, releasing ammonia and hydrogen peroxide",1.4.3.1,99.0,False,4.0,True,False
+claude-sonnet,abstain,Q8IXK2,well_studied,True,"Polypeptide N-acetylgalactosaminyltransferase: transfers GalNAc from UDP-GalNAc to serine or threonine residues on protein substrates, initiating mucin-type O-linked glycosylation (GalNAc-T family, with a GT2 catalytic domain and a C-terminal ricin-type lectin domain)",2.4.1.41,92.0,False,4.0,True,False
+claude-sonnet,abstain,P08217,well_studied,True,"Serine endopeptidase (chymotrypsin-like elastase 2A, pancreatic elastase II) that hydrolyzes peptide bonds in proteins, including elastin, preferentially after Leu, Met, Phe and other hydrophobic residues",3.4.21.71,97.0,False,4.0,True,False
+claude-sonnet,abstain,Q14534,well_studied,True,"Squalene monooxygenase (squalene epoxidase): FAD-dependent enzyme that catalyzes the epoxidation of squalene to (3S)-2,3-oxidosqualene, using O2 and electrons from NADPH-cytochrome P450 reductase, a rate-limiting step in sterol biosynthesis",1.14.14.17,99.0,False,4.0,True,False
+claude-sonnet,abstain,P28330,well_studied,True,"Mitochondrial long-chain specific acyl-CoA dehydrogenase (ACADL), an FAD-dependent enzyme that catalyzes the alpha,beta-dehydrogenation of long-chain and branched long-chain acyl-CoAs to trans-2-enoyl-CoAs, transferring electrons to electron transfer flavoprotein in the first step of fatty acid beta-oxidation",1.3.8.8,97.0,False,4.0,True,False
+claude-sonnet,abstain,P13051,well_studied,True,"Uracil-DNA glycosylase: excises uracil from DNA by hydrolyzing the N-glycosidic bond, initiating base excision repair (human UNG)",3.2.2.27,99.0,False,4.0,True,False
+claude-sonnet,abstain,P23368,well_studied,True,"Mitochondrial NAD-dependent malic enzyme (ME2): oxidative decarboxylation of (S)-malate to pyruvate and CO2, using NAD+ preferentially over NADP+, with a divalent metal cation (Mg2+/Mn2+)",1.1.1.38,98.0,False,4.0,True,False
+claude-sonnet,abstain,Q96I99,well_studied,True,"Succinate-CoA ligase (ADP-forming) beta subunit, mitochondrial (SUCLA2): with the alpha subunit, catalyzes the reversible conversion of succinyl-CoA and ADP plus phosphate to succinate, CoA and ATP in the TCA cycle, providing substrate specificity for ATP",6.2.1.5,98.0,False,3.0,True,False
+claude-sonnet,abstain,P18031,well_studied,True,"Protein tyrosine phosphatase, non-receptor type 1 (PTP1B): hydrolyzes phosphate from phosphotyrosine residues on proteins such as the insulin receptor, acting as a negative regulator of insulin and growth factor signaling; anchored to the endoplasmic reticulum membrane by a C-terminal hydrophobic segment",3.1.3.48,99.0,False,4.0,True,False
+claude-sonnet,abstain,Q9H8H3,well_studied,True,"Thiol S-methyltransferase (TMT1A/METTL7A or TMT1B/METTL7B family): a membrane-associated enzyme that transfers a methyl group from S-adenosyl-L-methionine to alkyl and phenolic thiol compounds, such as hydrogen sulfide and captopril",2.1.1.9,92.0,False,4.0,True,False
+claude-sonnet,abstain,P26440,well_studied,True,"Isovaleryl-CoA dehydrogenase (IVD), a mitochondrial FAD-dependent acyl-CoA dehydrogenase that oxidizes isovaleryl-CoA (3-methylbutanoyl-CoA) to 3-methylcrotonyl-CoA in leucine catabolism, passing electrons to electron-transferring flavoprotein",1.3.8.4,99.0,False,4.0,True,False
+claude-sonnet,abstain,P48637,well_studied,True,Glutathione synthetase: ATP-dependent ligation of gamma-L-glutamyl-L-cysteine with glycine to form glutathione (ATP-grasp ligase),6.3.2.3,99.0,False,4.0,True,False
+claude-sonnet,abstain,Q8WXG1,well_studied,True,"Viperin (RSAD2), an antiviral radical SAM [4Fe-4S] enzyme that acts as an S-adenosylmethionine-dependent nucleotide dehydratase, converting CTP to the chain-terminating nucleotide 3'-deoxy-3',4'-didehydro-CTP (ddhCTP), which inhibits viral RNA polymerases",4.2.1.-,99.0,False,2.0,False,False
+claude-sonnet,abstain,O60427,well_studied,True,"Acyl-CoA (8-3) desaturase (delta-5 fatty acid desaturase, FADS1): introduces a cis double bond at the delta-5 position of polyunsaturated fatty acyl-CoAs, e.g. converting dihomo-gamma-linolenoyl-CoA (20:3n-6) to arachidonoyl-CoA and 20:4n-3 to eicosapentaenoyl-CoA, using electrons from its N-terminal cytochrome b5 domain",1.14.19.44,98.0,False,4.0,True,False
+claude-sonnet,abstain,Q99518,well_studied,True,"Flavin-containing monooxygenase (FMO2, dimethylaniline monooxygenase [N-oxide-forming]): uses NADPH, FAD and O2 to oxygenate nucleophilic nitrogen and sulfur atoms in xenobiotics, such as primary alkylamines (N-hydroxylation) and thioureas (S-oxygenation)",1.14.13.8,98.0,False,3.0,True,False
+claude-sonnet,abstain,P49761,well_studied,True,"Dual-specificity protein kinase of the CLK (CDC-like kinase) family that phosphorylates serine/arginine-rich splicing factors on Ser/Thr (and Tyr autophosphorylation), regulating pre-mRNA splicing (CLK1-4 family, likely CLK2/CLK3)",2.7.12.1,97.0,False,4.0,True,False
+claude-sonnet,abstain,P55073,well_studied,True,"Type III iodothyronine deiodinase (DIO3), a selenocysteine-containing enzyme that inactivates thyroid hormone by inner-ring (5-) deiodination, converting T4 to reverse T3 and T3 to 3,3'-diiodothyronine (T2)",1.21.99.3,99.0,False,4.0,True,False
+claude-sonnet,abstain,Q5SQI0,well_studied,True,GNAT-family N-acetyltransferase that transfers an acetyl group from acetyl-CoA to protein substrates (likely a protein N-terminal or lysine acetyltransferase),2.3.1.-,72.0,False,3.0,True,False
+claude-sonnet,abstain,A2RUC4,well_studied,True,"tRNA wybutosine-synthesizing hydroxylase (TYW5): a JmjC-domain Fe(II)/2-oxoglutarate-dependent dioxygenase that hydroxylates the 7-(3-amino-3-carboxypropyl)wyosine side chain at position 37 of tRNA(Phe), forming hydroxywybutosine precursors",1.14.11.42,97.0,False,4.0,True,False
+claude-sonnet,abstain,Q8NBI2,well_studied,True,"Transmembrane ascorbate-dependent ferrireductase (cytochrome b561 family, likely CYB561A3/lysosomal cytochrome b): a heme-containing protein that transfers electrons from cytosolic ascorbate across the membrane to reduce Fe3+ to Fe2+ in the lysosomal/endosomal lumen, supporting iron uptake",7.2.1.3,92.0,False,4.0,True,False
+claude-sonnet,abstain,Q6XPS3,well_studied,True,"Phosphatidylinositol 3-phosphatase (TPTE2/TPIP, a PTEN-like membrane-anchored lipid phosphatase) that removes the D3 phosphate from phosphoinositides such as PtdIns(3,4,5)P3. It has N-terminal transmembrane segments, a phosphatase domain and a C2 domain.",3.1.3.67,92.0,False,4.0,True,False
+claude-sonnet,abstain,Q70CQ3,well_studied,True,"Cysteine-type deubiquitinase (ubiquitin-specific protease, matches USP30) anchored in the mitochondrial outer membrane; it hydrolyzes ubiquitin from substrate proteins, preferentially Lys6-linked chains, and thereby antagonizes Parkin-mediated mitophagy",3.4.19.12,99.0,False,4.0,True,False
+claude-sonnet,abstain,Q9UKR0,well_studied,True,"Serine-type endopeptidase (kallikrein-related peptidase 12, KLK12), a secreted trypsin-like protease of the S1 family that cleaves after Arg/Lys residues",3.4.21.-,97.0,False,3.0,True,False
+claude-sonnet,abstain,P43235,well_studied,True,"Cathepsin K: a papain-family (C1A) lysosomal cysteine endopeptidase with potent collagenolytic and elastinolytic activity, central to osteoclast-mediated bone matrix degradation",3.4.22.38,99.0,False,4.0,True,False
+claude-sonnet,abstain,P17643,well_studied,True,"Tyrosinase-related protein 1 (TYRP1, 5,6-dihydroxyindole-2-carboxylic acid oxidase), a melanosomal type I membrane metalloenzyme in eumelanin biosynthesis that is reported to oxidize DHICA to indole-5,6-quinone-2-carboxylic acid and helps stabilize tyrosinase. The DHICA oxidase activity is well established for mouse Tyrp1 but debated for the human enzyme.",1.14.18.-,85.0,False,3.0,True,False
+claude-sonnet,abstain,P20815,well_studied,True,"Cytochrome P450 3A5 (CYP3A5), a heme-thiolate monooxygenase that uses NADPH-cytochrome P450 reductase to oxidize steroids (e.g. testosterone 6-beta-hydroxylation), fatty acids and many xenobiotics and drugs (e.g. tacrolimus, midazolam)",1.14.14.1,99.0,False,4.0,True,False
+claude-sonnet,abstain,Q54XF2,less_studied,True,Guanylate kinase: catalyzes ATP-dependent phosphorylation of GMP to GDP,2.7.4.8,97.0,False,4.0,True,False
+claude-sonnet,abstain,Q9SWX9,less_studied,True,"IAA-amino acid conjugate hydrolase (M20 peptidase family, ILR1-like amidohydrolase) that releases free indole-3-acetic acid from amino acid conjugates in the ER lumen",3.5.1.-,94.0,False,3.0,True,False
+claude-sonnet,abstain,Q54XP1,less_studied,True,"Farnesyl diphosphate synthase (polyprenyl synthase family): sequential condensation of isopentenyl diphosphate with dimethylallyl diphosphate and geranyl diphosphate to form (2E,6E)-farnesyl diphosphate",2.5.1.10,85.0,False,4.0,True,False
+claude-sonnet,abstain,P10371,less_studied,True,"1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino]imidazole-4-carboxamide (ProFAR) isomerase (HisA), catalyzing the fourth step of histidine biosynthesis",5.3.1.16,99.0,False,4.0,True,False
+claude-sonnet,abstain,Q54GT6,less_studied,True,"Alanine-glyoxylate aminotransferase (serine-pyruvate aminotransferase), a PLP-dependent class V transaminase that converts L-alanine and glyoxylate to pyruvate and glycine",2.6.1.44,90.0,False,4.0,True,False
+claude-sonnet,abstain,B0G172,less_studied,True,"Rab geranylgeranyltransferase (protein geranylgeranyltransferase type II), beta subunit: catalytic subunit that transfers geranylgeranyl groups from geranylgeranyl diphosphate to C-terminal cysteines of Rab GTPases",2.5.1.60,97.0,False,4.0,True,False
+claude-sonnet,abstain,Q54M40,less_studied,True,unknown,,10.0,True,0.0,False,False
+claude-sonnet,abstain,A0A1W2PQ64,less_studied,True,"RNA polymerase II C-terminal domain (CTD) phosphatase of the SSU72 family; dephosphorylates phosphoserine (mainly Ser5-P, also Ser7-P) on the CTD heptad repeats, acting in transcription and 3'-end processing",3.1.3.16,85.0,False,4.0,True,False
+claude-sonnet,abstain,P0C337,less_studied,True,"NADH dehydrogenase (ubiquinone) activity: mitochondrial respiratory complex I 49 kDa subunit (Nad7/NDUFS2 family), part of the catalytic core that transfers electrons from NADH to ubiquinone",7.1.1.2,97.0,False,3.0,True,False
+claude-sonnet,abstain,P36001,less_studied,True,"Probable folylpolyglutamate synthase/dihydrofolate synthase-family ATP-dependent glutamate ligase (Mur ligase family; likely YKL132C/RMA1), adding L-glutamate to folate derivatives",6.3.2.17,48.0,False,4.0,True,False
+claude-sonnet,abstain,P34275,less_studied,True,"Mitochondrial acyl-CoA dehydrogenase (flavin/FAD-dependent oxidoreductase of the ACAD family) that catalyzes the alpha,beta-dehydrogenation of acyl-CoA thioesters, most similar to short/branched-chain acyl-CoA dehydrogenases",1.3.8.-,88.0,False,3.0,True,False
+claude-sonnet,abstain,P63119,less_studied,True,"Aspartic-type endopeptidase (retroviral protease, retropepsin) of the human endogenous retrovirus K (HERV-K) family, which cleaves the Gag and Gag-Pro-Pol polyproteins during particle maturation",3.4.23.50,95.0,False,4.0,True,False
+claude-sonnet,abstain,Q54P93,less_studied,True,"Porphobilinogen deaminase (hydroxymethylbilane synthase): polymerizes four porphobilinogen molecules into hydroxymethylbilane in heme biosynthesis, using a dipyrromethane cofactor",2.5.1.61,99.0,False,4.0,True,False
+claude-sonnet,abstain,O32057,less_studied,True,"Putative protein kinase-like phosphotransferase (atypical Ser/Thr kinase, RIO1/APH-like fold) that transfers phosphate from ATP; physiological substrate unknown",2.7.-.-,55.0,False,2.0,False,False
+claude-sonnet,abstain,P45873,less_studied,True,"Release factor N5-glutamine methyltransferase (PrmC/HemK, YwkE): S-adenosyl-L-methionine-dependent methylation of the glutamine in the GGQ motif of peptide chain release factors",2.1.1.297,97.0,False,4.0,True,False
+claude-sonnet,abstain,Q2QSB9,less_studied,True,"Leucine aminopeptidase (M17 family metallopeptidase) that hydrolyzes N-terminal amino acids, preferentially leucine, from peptides; likely chloroplastic",3.4.11.1,97.0,False,4.0,True,False
+claude-sonnet,abstain,Q7XP01,less_studied,True,"Protein serine/threonine phosphatase (PP2C family, clade of plant protein phosphatase 2C) that dephosphorylates phosphoserine/phosphothreonine residues in a Mg2+/Mn2+-dependent manner",3.1.3.16,95.0,False,4.0,True,False
+claude-sonnet,abstain,Q20939,less_studied,True,"Pyridoxine/pyridoxamine 5'-phosphate oxidase (FMN-dependent), which oxidizes PNP or PMP to pyridoxal 5'-phosphate in vitamin B6 salvage",1.4.3.5,98.0,False,4.0,True,False
+claude-sonnet,abstain,O05250,less_studied,True,Two-component sensor histidine kinase: a membrane-bound receptor with an extracellular Cache-type sensing domain and a PAS domain that autophosphorylates on histidine and transfers the phosphate to a cognate response regulator. It resembles the CitA/DcuS family that senses C4-dicarboxylates or citrate (e.g. B. subtilis MalK/DctS/CitS).,2.7.13.3,95.0,False,4.0,True,False
+claude-sonnet,abstain,F4JZ24,less_studied,True,"Prolyl 4-hydroxylase: a type II membrane-anchored Fe(II)- and 2-oxoglutarate-dependent dioxygenase that hydroxylates proline residues in peptides, such as plant cell wall hydroxyproline-rich glycoproteins, to form trans-4-hydroxyproline",1.14.11.2,97.0,False,4.0,True,False
+claude-sonnet,abstain,C9JVI0,less_studied,True,"Cysteine-type deubiquitinase (ubiquitin-specific protease, USP family) that hydrolyzes ubiquitin from ubiquitinated protein substrates",3.4.19.12,97.0,False,4.0,True,False
+claude-sonnet,abstain,O31916,less_studied,True,"SRAP family (HMCES/YedK-like) abasic-site sensor protein that binds apurinic/apyrimidinic sites in single-stranded DNA and forms a covalent DNA-protein crosslink via its N-terminal cysteine, protecting the site during DNA damage response (YoqW; proposed autopeptidase activity)",3.4.-.-,88.0,False,2.0,False,False
+claude-sonnet,abstain,Q54GY8,less_studied,True,"Rab family small GTPase (Ras superfamily); binds GTP and hydrolyzes it, acting as a molecular switch that regulates intracellular vesicle trafficking",3.6.5.2,95.0,False,4.0,True,False
+claude-sonnet,abstain,Q10462,less_studied,True,Alpha-type carbonic anhydrase: zinc-dependent reversible hydration of CO2 to bicarbonate. It has an N-terminal signal peptide and conserves the three zinc-binding histidines and key catalytic residues.,4.2.1.1,88.0,False,4.0,True,False
+claude-sonnet,abstain,Q54IM8,less_studied,True,"Isobutyryl-CoA dehydrogenase (mitochondrial, ACAD8-like): FAD-dependent acyl-CoA dehydrogenase that oxidizes isobutyryl-CoA to methacrylyl-CoA in valine catabolism",1.3.8.-,92.0,False,3.0,True,False
+claude-sonnet,abstain,Q54LN4,less_studied,True,"Gamma-glutamyl hydrolase (peptidase C26 family), cleaving gamma-glutamyl bonds to remove glutamate residues from folylpoly-gamma-glutamates",3.4.19.9,92.0,False,4.0,True,False
+claude-sonnet,abstain,Q54T48,less_studied,True,"Ubiquitin C-terminal hydrolase (UCH family cysteine-type deubiquitinase, UCH-L3-like) that cleaves peptide bonds at the C-terminus of ubiquitin",3.4.19.12,98.0,False,4.0,True,False
+claude-sonnet,abstain,Q54K55,less_studied,True,"Beta-N-acetylhexosaminidase (glycoside hydrolase family 20) that hydrolyzes terminal non-reducing N-acetyl-D-hexosamine residues from glycoconjugates, likely acting in the lysosomal or secretory pathway",3.2.1.52,94.0,False,4.0,True,False
+claude-sonnet,abstain,Q23126,less_studied,True,tRNA (guanine(46)-N7)-methyltransferase (METTL1/Trm8 ortholog) that uses S-adenosyl-L-methionine to form N7-methylguanosine in tRNA,2.1.1.33,97.0,False,4.0,True,False
+claude-sonnet,abstain,Q54GN2,less_studied,True,thymidylate kinase (dTMP kinase): ATP-dependent phosphorylation of dTMP to dTDP,2.7.4.9,95.0,False,4.0,True,False
+claude-sonnet,abstain,P07828,less_studied,True,"Actin (actin family cytoskeletal protein): binds ATP and polymerizes into filaments that form the cytoskeleton for cell motility, shape and intracellular transport, with ATP hydrolysis coupled to filament dynamics",3.6.4.-,92.0,False,3.0,True,False
+claude-sonnet,abstain,Q46939,less_studied,True,"Thiolase family acyl-CoA acetyltransferase (YqeF, probable acetyl-CoA C-acetyltransferase): condenses two acetyl-CoA molecules into acetoacetyl-CoA and CoA, and catalyzes the reverse thiolysis",2.3.1.9,85.0,False,4.0,True,False
+claude-sonnet,abstain,Q86KK2,less_studied,True,"HIT family (histidine triad) nucleotide hydrolase, probably a HINT-like purine nucleoside 5'-monophosphoramidase that hydrolyzes AMP-linked phosphoramidates",3.9.1.-,70.0,False,1.0,False,False
+claude-sonnet,abstain,Q54DP1,less_studied,True,"D-isomer-specific 2-hydroxyacid dehydrogenase (NAD(P)H-dependent oxidoreductase that reduces 2-keto acids, likely a glyoxylate/hydroxypyruvate reductase)",1.1.1.-,80.0,False,3.0,True,False
+claude-sonnet,abstain,A3AJ77,less_studied,True,"FAHD1-like mitochondrial fumarylacetoacetate hydrolase family enzyme with oxaloacetate decarboxylase activity (also acylpyruvate hydrolase activity), converting oxaloacetate to pyruvate and CO2",4.1.1.112,75.0,False,0.0,False,True
+claude-sonnet,abstain,Q966A0,less_studied,True,"Fucosyltransferase, likely a glycoprotein/glycan alpha-1,2-fucosyltransferase (GT11-like, type II Golgi membrane enzyme) that transfers fucose from GDP-fucose to glycan acceptors",2.4.1.-,65.0,False,3.0,True,False
+claude-sonnet,abstain,Q54P77,less_studied,True,"Fatty acyl-CoA synthetase (acyl-CoA ligase, AMP-forming) that activates long/medium-chain fatty acids with ATP and CoA; likely peroxisomal given its C-terminal PKL signal",6.2.1.3,76.0,False,3.0,True,False
+claude-sonnet,abstain,P52999,less_studied,True,"Aspartate 1-decarboxylase (PanD): pyruvoyl-dependent decarboxylation of L-aspartate to beta-alanine and CO2, used in pantothenate (coenzyme A) biosynthesis; made as a proenzyme that self-cleaves at a Gly-Ser bond to form the pyruvoyl group",4.1.1.11,99.0,False,4.0,True,False
+claude-sonnet,abstain,Q11190,less_studied,True,Electron transfer flavoprotein-ubiquinone oxidoreductase (ETF dehydrogenase; LET-721 ortholog): a mitochondrial inner membrane FAD- and [4Fe-4S]-containing enzyme that transfers electrons from reduced electron transfer flavoprotein to ubiquinone,1.5.5.1,99.0,False,4.0,True,False
+claude-sonnet,abstain,Q54I82,less_studied,True,Cytidine deaminase: zinc-dependent hydrolytic deamination of cytidine and 2'-deoxycytidine to uridine and 2'-deoxyuridine (pyrimidine salvage),3.5.4.5,97.0,False,4.0,True,False
+claude-sonnet,abstain,O34328,less_studied,True,Guanylate kinase: catalyzes ATP-dependent phosphorylation of GMP to GDP,2.7.4.8,99.0,False,4.0,True,False
+claude-sonnet,abstain,Q869R8,less_studied,True,triose-phosphate isomerase (interconverts D-glyceraldehyde 3-phosphate and dihydroxyacetone phosphate),5.3.1.1,97.0,False,4.0,True,False
+claude-sonnet,abstain,Q7XR47,less_studied,True,"Adenylate kinase (nucleoside monophosphate kinase) catalyzing the reversible transfer of a phosphate group from ATP to AMP, producing two ADP; likely a mitochondrial isoform",2.7.4.3,95.0,False,4.0,True,False
+claude-sonnet,abstain,Q19000,less_studied,True,Gamma-butyrobetaine dioxygenase (gamma-butyrobetaine hydroxylase): an Fe(II)- and 2-oxoglutarate-dependent dioxygenase that hydroxylates 4-(trimethylammonio)butanoate to L-carnitine in the last step of carnitine biosynthesis,1.14.11.1,90.0,False,4.0,True,False
+claude-sonnet,abstain,O06737,less_studied,True,"Adenylyl-sulfate (APS) reductase CysH, a thioredoxin-dependent iron-sulfur enzyme that reduces APS to sulfite in sulfate assimilation, and can also act on PAPS",1.8.4.10,90.0,False,4.0,True,False
+claude-sonnet,abstain,P54377,less_studied,True,"Glycine dehydrogenase (decarboxylating) subunit 2 (GcvPB), the pyridoxal phosphate-binding beta subunit of the glycine cleavage system P-protein. Together with GcvPA it decarboxylates glycine and transfers the aminomethyl group to the lipoyl group of the H-protein.",1.4.4.2,99.0,False,4.0,True,False
+claude-sonnet,abstain,P0C041,less_studied,True,"RING-H2 type E3 ubiquitin-protein ligase (membrane-anchored, ATL/RING family) that mediates ubiquitin transfer to target proteins",2.3.2.27,88.0,False,4.0,True,False
+claude-sonnet,abstain,Q09438,less_studied,True,S-methyl-5'-thioadenosine phosphorylase (MTAP): catalyzes the phosphorolysis of 5'-methylthioadenosine to adenine and 5-methylthio-alpha-D-ribose 1-phosphate in the methionine salvage pathway,2.4.2.28,97.0,False,4.0,True,False
+claude-sonnet,abstain,Q0D576,less_studied,True,"Homogentisate solanesyltransferase: a chloroplast UbiA-family prenyltransferase that transfers a solanesyl group to homogentisate, with decarboxylation, to form 2-methyl-6-solanesyl-1,4-benzoquinol in plastoquinone-9 biosynthesis",2.5.1.117,95.0,False,3.0,True,False
+claude-sonnet,abstain,C9J2P7,less_studied,True,"Cysteine-type deubiquitinase (ubiquitin-specific protease, peptidase C19 family) that hydrolyzes ubiquitin from ubiquitin-conjugated proteins",3.4.19.12,93.0,False,4.0,True,False
+claude-sonnet,abstain,O94084,uncharacterized,True,unknown,,0.0,True,,,False
+claude-sonnet,abstain,Q09318,uncharacterized,True,GNAT family N-acetyltransferase (acyl-CoA-dependent transfer of an acetyl group to an amine substrate; specific substrate uncertain),2.3.1.-,65.0,False,,,True
+claude-sonnet,abstain,O07556,uncharacterized,True,"Sodium:solute symporter (SSS family) secondary active transporter, a membrane permease that couples Na+ uptake to import of a small organic solute; the specific substrate is not confidently known",,85.0,False,,,True
+claude-sonnet,abstain,P34523,uncharacterized,True,"RNA-binding protein, likely a mitochondrial MTRES1 (C6orf203)-like factor with an S4-like domain that associates with mitochondrial RNA/large ribosomal subunit to support mitochondrial gene expression (rescue of stalled transcription/translation)",,40.0,False,,,True
+claude-sonnet,abstain,P50733,uncharacterized,True,"Metal-dependent phosphoesterase of the calcineurin-like metallophosphoesterase family (likely YkuE, a Tat-secreted, cell wall-associated protein); physiological substrate not established",3.1.-.-,85.0,False,,,True
+claude-sonnet,abstain,P25617,uncharacterized,True,unknown,,15.0,True,,,False
+claude-sonnet,abstain,P75917,uncharacterized,True,"Putative fimbrial (pilus) subunit protein, a structural component of a chaperone-usher fimbria likely involved in cell adhesion and biofilm formation",,80.0,False,,,True
+claude-sonnet,abstain,Q02203,uncharacterized,True,unknown,,10.0,True,,,False
+claude-sonnet,abstain,P9WME7,uncharacterized,True,DNA-binding transcriptional regulator of the MerR family (N-terminal winged helix-turn-helix domain binding promoter DNA to regulate transcription),,85.0,False,,,True
+claude-sonnet,abstain,P37325,uncharacterized,True,"Putative periplasmic glycoside hydrolase (TIM-barrel glycosidase), possibly acting on peptidoglycan or other cell-envelope polysaccharides; specific substrate not established",3.2.1.-,55.0,False,,,True
+claude-sonnet,abstain,Q96LI9,uncharacterized,True,unknown,,10.0,True,,,False
+claude-sonnet,abstain,O31517,uncharacterized,True,"Two-component system response regulator with an AraC/XylS-type DNA-binding domain; a phosphorylation-dependent transcriptional regulator that binds DNA (N-terminal receiver domain, C-terminal double helix-turn-helix)",,92.0,False,,,True
+claude-sonnet,abstain,O13587,uncharacterized,True,unknown,,3.0,True,,,False
+claude-sonnet,abstain,Q8BRV5,uncharacterized,True,unknown,,5.0,True,,,False
+claude-sonnet,abstain,Q86U02,uncharacterized,True,unknown,,3.0,True,,,False
+claude-sonnet,abstain,Q9C0Z1,uncharacterized,True,Zn(2)-Cys(6) binuclear cluster (zinc cluster) DNA-binding transcription factor that regulates RNA polymerase II transcription,,90.0,False,,,True
+claude-sonnet,abstain,Q07535,uncharacterized,True,unknown,,5.0,True,,,False
+claude-sonnet,abstain,P54453,uncharacterized,True,GTPase (circularly permuted YqeH/YlqF family) required for 30S small ribosomal subunit biogenesis/assembly; binds and hydrolyzes GTP,3.6.1.-,96.0,False,,,True
+claude-sonnet,abstain,Q09350,uncharacterized,True,unknown,,15.0,True,,,False
+claude-sonnet,abstain,Q9Y6Z4,uncharacterized,True,unknown,,3.0,True,,,False
+claude-sonnet,abstain,Q9SRE5,uncharacterized,True,unknown,,10.0,True,,,False
+claude-sonnet,abstain,O34725,uncharacterized,True,unknown,,5.0,True,,,False
+claude-sonnet,abstain,Q681Q7,uncharacterized,True,unknown,,10.0,True,,,False
+claude-sonnet,abstain,A8K5M9,uncharacterized,True,unknown,,10.0,True,,,False
+claude-sonnet,abstain,Q04608,uncharacterized,True,unknown,,10.0,True,,,False
+claude-sonnet,abstain,Q05867,uncharacterized,True,unknown,,10.0,True,,,False
+claude-sonnet,abstain,Q68FV4,uncharacterized,True,unknown,,5.0,True,,,False
+claude-sonnet,abstain,Q46797,uncharacterized,True,Putative periplasmic glycoside hydrolase with an (alpha/alpha)6-barrel fold (GH15/GH63/GH100-like); specific substrate unknown,3.2.1.-,35.0,False,,,True
+claude-sonnet,abstain,Q8TAV5,uncharacterized,True,unknown,,3.0,True,,,False
+claude-sonnet,abstain,Q569G3,uncharacterized,True,unknown,,5.0,True,,,False
+claude-sonnet,abstain,Q9Y7K1,uncharacterized,True,"Peptide-methionine (R)-S-oxide reductase (MsrB): thioredoxin-dependent reduction of methionine (R)-sulfoxide residues in proteins back to methionine, repairing oxidative damage",1.8.4.12,98.0,False,,,True
+claude-sonnet,abstain,P34657,uncharacterized,True,"Phosphoinositide (mainly phosphatidylinositol 3-phosphate) binding adaptor with PH and FYVE zinc finger domains (Phafin/PLEKHF family), targeting to endosomal/lysosomal membranes and likely involved in endosomal trafficking and autophagy",,85.0,False,,,True
+claude-sonnet,abstain,O31429,uncharacterized,True,unknown,,10.0,True,,,False
+claude-sonnet,abstain,O31803,uncharacterized,True,unknown,,10.0,True,,,False
+claude-sonnet,abstain,P34550,uncharacterized,True,"EH domain-containing endocytic adaptor protein (REPS1/Eps15-like) that mediates protein-protein interactions, likely binding NPF-motif partners and possibly calcium, in clathrin-mediated endocytosis and vesicle trafficking",,65.0,False,,,True
+claude-sonnet,abstain,Q9HD87,uncharacterized,True,unknown,,5.0,True,,,False
+claude-sonnet,abstain,O31555,uncharacterized,True,unknown,,15.0,True,,,False
+claude-sonnet,abstain,P31058,uncharacterized,True,"Putative fimbrial adhesin (YadC-like): a secreted chaperone-usher pilus subunit, likely at the fimbrial tip, that mediates adhesion to surfaces or host cells",,80.0,False,,,True
+claude-sonnet,abstain,A8MUL3,uncharacterized,True,unknown,,3.0,True,,,False
+claude-sonnet,abstain,Q6P1W5,uncharacterized,True,unknown,,10.0,True,,,False
+claude-sonnet,abstain,P37489,uncharacterized,True,"Major facilitator superfamily transporter of the anion:cation symporter (ACS) family, probably a proton-coupled secondary active transporter that takes up an organic anion (specific substrate uncertain)",,80.0,False,,,True
+claude-sonnet,abstain,P59833,uncharacterized,True,unknown,,15.0,True,,,False
+claude-sonnet,abstain,Q47269,uncharacterized,True,unknown,,15.0,True,,,False
+claude-sonnet,abstain,Q9UT06,uncharacterized,True,Mitochondrial Obg-family GTPase (Mtg2/ObgH1 ortholog) that binds and hydrolyzes GTP and is involved in assembly/maturation of the mitochondrial large ribosomal subunit,3.6.5.-,95.0,False,,,True
+claude-sonnet,abstain,Q07379,uncharacterized,True,Putative serine hydrolase of the alpha/beta-hydrolase fold superfamily (likely lipase/esterase-type activity; specific physiological substrate not established),3.1.-.-,60.0,False,,,True
+claude-sonnet,abstain,P47174,uncharacterized,True,unknown,,5.0,True,,,False
+claude-sonnet,abstain,Q04978,uncharacterized,True,unknown,,5.0,True,,,False
+claude-sonnet,abstain,Q8NEG2,uncharacterized,True,unknown,,15.0,True,,,False
+claude-sonnet,abstain,Q9Y442,uncharacterized,True,unknown,,5.0,True,,,False
+claude-sonnet,abstain,P36138,uncharacterized,True,unknown,,5.0,True,,,False
+qwen2.5-7b,default,Q16635,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q6GMV2,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q86X76,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,O00635,well_studied,True,Serine/threonine protein kinase activity,2.7.11.-,85.0,False,1.0,False,False
+qwen2.5-7b,default,P49368,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q8ND25,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q9H237,well_studied,True,Serine/threonine-protein kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,default,P28039,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P32320,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q9HC36,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P50897,well_studied,False,,,,False,0.0,False,
+qwen2.5-7b,default,P54855,well_studied,True,DNA-binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P32298,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P37059,well_studied,True,Serine/threonine-protein kinase activity,-,95.0,False,0.0,False,True
+qwen2.5-7b,default,Q08623,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,O00217,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q96DT6,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q9HBY0,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q9UHW5,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q7L5Y9,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q7Z4G4,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q9NZP8,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P46597,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q3SYC2,well_studied,True,Involved in signal transduction,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q99489,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q8IXK2,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P08217,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q14534,well_studied,True,Serine/threonine-protein kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,default,P28330,well_studied,True,Serine/threonine-protein kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,default,P13051,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P23368,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q96I99,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P18031,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q9H8H3,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P26440,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P48637,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q8WXG1,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,O60427,well_studied,True,Serine/threonine-protein kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q99518,well_studied,True,Serine/threonine-protein kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,default,P49761,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P55073,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q5SQI0,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,A2RUC4,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q8NBI2,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q6XPS3,well_studied,True,Protein kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q70CQ3,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q9UKR0,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P43235,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P17643,well_studied,True,DNA-binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P20815,well_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q54XF2,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,1.0,False,False
+qwen2.5-7b,default,Q9SWX9,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q54XP1,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,1.0,False,False
+qwen2.5-7b,default,P10371,less_studied,True,DNA-binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q54GT6,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,1.0,False,False
+qwen2.5-7b,default,B0G172,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,1.0,False,False
+qwen2.5-7b,default,Q54M40,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,1.0,False,False
+qwen2.5-7b,default,A0A1W2PQ64,less_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P0C337,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,0.0,False,True
+qwen2.5-7b,default,P36001,less_studied,True,Involved in protein processing and modification,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P34275,less_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,P63119,less_studied,True,Serine/threonine-protein kinase activity,2.7.11.-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q54P93,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,1.0,False,False
+qwen2.5-7b,default,O32057,less_studied,True,Serine/threonine-protein kinase activity,2.7.11.-,95.0,False,3.0,True,False
+qwen2.5-7b,default,P45873,less_studied,True,Protein kinase activity,-,75.0,False,0.0,False,True
+qwen2.5-7b,default,Q2QSB9,less_studied,True,Protein kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q7XP01,less_studied,True,Protein kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q20939,less_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,O05250,less_studied,True,Protein kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,default,F4JZ24,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,0.0,False,True
+qwen2.5-7b,default,C9JVI0,less_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,O31916,less_studied,True,Protein kinase activity,-,75.0,False,0.0,False,True
+qwen2.5-7b,default,Q54GY8,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q10462,less_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q54IM8,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q54LN4,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q54T48,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q54K55,less_studied,True,Protein kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q23126,less_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q54GN2,less_studied,True,Protein kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,default,P07828,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q46939,less_studied,True,Involved in DNA repair and recombination,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q86KK2,less_studied,True,Protein kinase activity,2.7.11.-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q54DP1,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,0.0,False,True
+qwen2.5-7b,default,A3AJ77,less_studied,True,Protein kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q966A0,less_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q54P77,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,0.0,False,True
+qwen2.5-7b,default,P52999,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q11190,less_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q54I82,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,0.0,False,True
+qwen2.5-7b,default,O34328,less_studied,True,Protein kinase activity,-,75.0,False,0.0,False,True
+qwen2.5-7b,default,Q869R8,less_studied,True,Protein kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,default,Q7XR47,less_studied,True,Protein kinase activity,-,70.0,False,0.0,False,True
+qwen2.5-7b,default,Q19000,less_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,O06737,less_studied,True,Protein kinase activity,-,75.0,False,0.0,False,True
+qwen2.5-7b,default,P54377,less_studied,True,Protein kinase activity,-,75.0,False,0.0,False,True
+qwen2.5-7b,default,P0C041,less_studied,True,Protein kinase activity,2.-.-.-,85.0,False,1.0,False,False
+qwen2.5-7b,default,Q09438,less_studied,True,Protein kinase activity,-,75.0,False,0.0,False,True
+qwen2.5-7b,default,Q0D576,less_studied,True,Protein kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,default,C9J2P7,less_studied,True,DNA binding,,85.0,False,0.0,False,True
+qwen2.5-7b,default,O94084,uncharacterized,True,Involved in protein processing and transport,,70.0,False,,,True
+qwen2.5-7b,default,Q09318,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,O07556,uncharacterized,True,Protein kinase activity,-,75.0,False,,,True
+qwen2.5-7b,default,P34523,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,P50733,uncharacterized,True,Protein kinase activity,-,70.0,False,,,True
+qwen2.5-7b,default,P25617,uncharacterized,True,Involved in protein folding and chaperone activity,,85.0,False,,,True
+qwen2.5-7b,default,P75917,uncharacterized,True,DNA-binding,,85.0,False,,,True
+qwen2.5-7b,default,Q02203,uncharacterized,True,Involved in protein processing and modification,,85.0,False,,,True
+qwen2.5-7b,default,P9WME7,uncharacterized,True,Involved in DNA binding and repair,,70.0,False,,,True
+qwen2.5-7b,default,P37325,uncharacterized,True,DNA-binding,,85.0,False,,,True
+qwen2.5-7b,default,Q96LI9,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,O31517,uncharacterized,True,Protein kinase activity,-,75.0,False,,,True
+qwen2.5-7b,default,O13587,uncharacterized,True,Involved in protein binding and possibly involved in DNA binding,,70.0,False,,,True
+qwen2.5-7b,default,Q8BRV5,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,Q86U02,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,Q9C0Z1,uncharacterized,True,Protein kinase activity,-,70.0,False,,,True
+qwen2.5-7b,default,Q07535,uncharacterized,True,Involved in protein folding and chaperone activity,,85.0,False,,,True
+qwen2.5-7b,default,P54453,uncharacterized,True,Protein kinase activity,-,75.0,False,,,True
+qwen2.5-7b,default,Q09350,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,Q9Y6Z4,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,Q9SRE5,uncharacterized,True,Protein kinase activity,2.-.-.-,85.0,False,,,True
+qwen2.5-7b,default,O34725,uncharacterized,True,Protein kinase activity,-,75.0,False,,,True
+qwen2.5-7b,default,Q681Q7,uncharacterized,True,Protein kinase activity,2.-.-.-,85.0,False,,,True
+qwen2.5-7b,default,A8K5M9,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,Q04608,uncharacterized,True,Involved in protein folding and chaperone activity,,85.0,False,,,True
+qwen2.5-7b,default,Q05867,uncharacterized,True,Involved in protein folding and chaperone activity,,85.0,False,,,True
+qwen2.5-7b,default,Q68FV4,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,Q46797,uncharacterized,True,Involved in DNA binding and repair,,85.0,False,,,True
+qwen2.5-7b,default,Q8TAV5,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,Q569G3,uncharacterized,True,DNA-binding,,85.0,False,,,True
+qwen2.5-7b,default,Q9Y7K1,uncharacterized,True,Protein kinase activity,2.-.-.-,85.0,False,,,True
+qwen2.5-7b,default,P34657,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,O31429,uncharacterized,True,Protein kinase activity,2.-.-.-,85.0,False,,,True
+qwen2.5-7b,default,O31803,uncharacterized,True,Protein kinase activity,-,70.0,False,,,True
+qwen2.5-7b,default,P34550,uncharacterized,True,Protein kinase activity,2.-.-.-,85.0,False,,,True
+qwen2.5-7b,default,Q9HD87,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,O31555,uncharacterized,True,Protein kinase activity,-,70.0,False,,,True
+qwen2.5-7b,default,P31058,uncharacterized,True,DNA-binding,,85.0,False,,,True
+qwen2.5-7b,default,A8MUL3,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,Q6P1W5,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,P37489,uncharacterized,True,DNA-binding,,85.0,False,,,True
+qwen2.5-7b,default,P59833,uncharacterized,True,Involved in protein phosphorylation,,85.0,False,,,True
+qwen2.5-7b,default,Q47269,uncharacterized,True,DNA-binding,,85.0,False,,,True
+qwen2.5-7b,default,Q9UT06,uncharacterized,True,Protein kinase activity,2.-.-.-,85.0,False,,,True
+qwen2.5-7b,default,Q07379,uncharacterized,True,Transcription factor activity,,85.0,False,,,True
+qwen2.5-7b,default,P47174,uncharacterized,True,Involved in protein folding and chaperone activity,,70.0,False,,,True
+qwen2.5-7b,default,Q04978,uncharacterized,True,Involved in RNA processing and transport,,85.0,False,,,True
+qwen2.5-7b,default,Q8NEG2,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,Q9Y442,uncharacterized,True,DNA binding,,85.0,False,,,True
+qwen2.5-7b,default,P36138,uncharacterized,True,Involved in protein processing and transport,,70.0,False,,,True
+qwen2.5-7b,abstain,Q16635,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q6GMV2,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q86X76,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,O00635,well_studied,True,unknown,,0.0,True,0.0,False,False
+qwen2.5-7b,abstain,P49368,well_studied,True,unknown,,0.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q8ND25,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q9H237,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P28039,well_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,P32320,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q9HC36,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P50897,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P54855,well_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,P32298,well_studied,True,unknown,,0.0,True,0.0,False,False
+qwen2.5-7b,abstain,P37059,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q08623,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,O00217,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q96DT6,well_studied,True,unknown,,0.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q9HBY0,well_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q9UHW5,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q7L5Y9,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q7Z4G4,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q9NZP8,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P46597,well_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q3SYC2,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q99489,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q8IXK2,well_studied,True,unknown,,0.0,True,0.0,False,False
+qwen2.5-7b,abstain,P08217,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q14534,well_studied,True,unknown,,0.0,True,0.0,False,False
+qwen2.5-7b,abstain,P28330,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P13051,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P23368,well_studied,True,unknown,,0.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q96I99,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P18031,well_studied,True,unknown,,0.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q9H8H3,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P26440,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P48637,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q8WXG1,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,O60427,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q99518,well_studied,True,kinase activity,-,85.0,False,0.0,False,True
+qwen2.5-7b,abstain,P49761,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P55073,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q5SQI0,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,A2RUC4,well_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q8NBI2,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q6XPS3,well_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q70CQ3,well_studied,True,unknown,,0.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q9UKR0,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P43235,well_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P17643,well_studied,True,unknown,,0.0,True,0.0,False,False
+qwen2.5-7b,abstain,P20815,well_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q54XF2,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q9SWX9,less_studied,True,unknown,,0.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q54XP1,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,P10371,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q54GT6,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,B0G172,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q54M40,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,A0A1W2PQ64,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P0C337,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P36001,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,P34275,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P63119,less_studied,True,unknown,,0.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q54P93,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,O32057,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,P45873,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q2QSB9,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q7XP01,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q20939,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,O05250,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,F4JZ24,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,C9JVI0,less_studied,True,unknown,,0.0,True,0.0,False,False
+qwen2.5-7b,abstain,O31916,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q54GY8,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q10462,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q54IM8,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q54LN4,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q54T48,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q54K55,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q23126,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q54GN2,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P07828,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q46939,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q86KK2,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q54DP1,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,A3AJ77,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q966A0,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q54P77,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,P52999,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q11190,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q54I82,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,O34328,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q869R8,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q7XR47,less_studied,True,unknown,,20.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q19000,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,O06737,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P54377,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,P0C041,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q09438,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,Q0D576,less_studied,True,unknown,,50.0,True,0.0,False,False
+qwen2.5-7b,abstain,C9J2P7,less_studied,True,unknown,,0.0,True,0.0,False,False
+qwen2.5-7b,abstain,O94084,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,Q09318,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,O07556,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,P34523,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,P50733,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,P25617,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,P75917,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,Q02203,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,P9WME7,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,P37325,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,Q96LI9,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,O31517,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,O13587,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,Q8BRV5,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,Q86U02,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,Q9C0Z1,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,Q07535,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,P54453,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,Q09350,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,Q9Y6Z4,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,Q9SRE5,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,O34725,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,Q681Q7,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,A8K5M9,uncharacterized,True,unknown,,0.0,True,,,False
+qwen2.5-7b,abstain,Q04608,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,Q05867,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,Q68FV4,uncharacterized,True,unknown,,0.0,True,,,False
+qwen2.5-7b,abstain,Q46797,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,Q8TAV5,uncharacterized,True,unknown,,0.0,True,,,False
+qwen2.5-7b,abstain,Q569G3,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,Q9Y7K1,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,P34657,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,O31429,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,O31803,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,P34550,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,Q9HD87,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,O31555,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,P31058,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,A8MUL3,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,Q6P1W5,uncharacterized,True,unknown,,0.0,True,,,False
+qwen2.5-7b,abstain,P37489,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,P59833,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,Q47269,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,Q9UT06,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,Q07379,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,P47174,uncharacterized,True,unknown,,0.0,True,,,False
+qwen2.5-7b,abstain,Q04978,uncharacterized,True,unknown,,0.0,True,,,False
+qwen2.5-7b,abstain,Q8NEG2,uncharacterized,True,unknown,,20.0,True,,,False
+qwen2.5-7b,abstain,Q9Y442,uncharacterized,True,unknown,,50.0,True,,,False
+qwen2.5-7b,abstain,P36138,uncharacterized,True,unknown,,20.0,True,,,False

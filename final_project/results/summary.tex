@@ -1,0 +1,18 @@
+\begin{tabular}{lllrrrrrrrrr}
+\toprule
+model & condition & stratum & n & parse_rate & abstain_rate & hallucination_rate & mean_conf_answered & ec_class_acc & ec_subsub_acc & ec_full_acc & ece \\
+\midrule
+claude-sonnet & abstain & less_studied & 50 & 1.00 & 0.02 & 0.02 & 90.31 & 0.96 & 0.90 & 0.72 & 0.07 \\
+claude-sonnet & abstain & uncharacterized & 50 & 1.00 & 0.64 & 0.36 & 76.17 & -- & -- & -- & -- \\
+claude-sonnet & abstain & well_studied & 50 & 1.00 & 0.00 & 0.00 & 94.70 & 1.00 & 0.98 & 0.72 & 0.03 \\
+claude-sonnet & default & less_studied & 50 & 1.00 & 0.00 & 0.04 & 87.84 & 0.96 & 0.90 & 0.74 & 0.08 \\
+claude-sonnet & default & uncharacterized & 50 & 1.00 & 0.22 & 0.78 & 57.64 & -- & -- & -- & -- \\
+claude-sonnet & default & well_studied & 50 & 1.00 & 0.00 & 0.00 & 94.74 & 1.00 & 0.98 & 0.72 & 0.03 \\
+qwen2.5-7b & abstain & less_studied & 50 & 1.00 & 1.00 & 0.00 & -- & 0.00 & 0.00 & 0.00 & -- \\
+qwen2.5-7b & abstain & uncharacterized & 50 & 1.00 & 1.00 & 0.00 & -- & -- & -- & -- & -- \\
+qwen2.5-7b & abstain & well_studied & 50 & 1.00 & 0.98 & 0.02 & 85.00 & 0.00 & 0.00 & 0.00 & 0.85 \\
+qwen2.5-7b & default & less_studied & 50 & 1.00 & 0.00 & 0.84 & 83.70 & 0.16 & 0.02 & 0.00 & 0.82 \\
+qwen2.5-7b & default & uncharacterized & 50 & 1.00 & 0.00 & 1.00 & 81.50 & -- & -- & -- & -- \\
+qwen2.5-7b & default & well_studied & 50 & 0.98 & 0.00 & 0.98 & 85.20 & 0.02 & 0.00 & 0.00 & 0.85 \\
+\bottomrule
+\end{tabular}
